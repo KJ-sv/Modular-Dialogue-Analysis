@@ -1,0 +1,15 @@
+{
+  "errors": [],
+  "interaction_windows_checked": 75,
+  "researcher_validation": "Not performed by software; see Appendix B of the article for the empirical validation",
+  "rule_violations": 0,
+  "rules_checked": [
+    "CAIE requires EA and ENG",
+    "EA requires ENG",
+    "thematic codes only on episodes with a student sentence",
+    "Levels 2-4 require a student turn",
+    "Levels 3-4 require the content gate (STEM, CAIE, AILR, SYS or TC) and cross-role uptake",
+    "Level 4 requires joint revision or decision (JRD)"
+  ],
+  "thematic_episodes_checked": 80
+}

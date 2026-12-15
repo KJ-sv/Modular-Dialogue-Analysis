@@ -1,0 +1,357 @@
+from_turn,to_turn,day,table,activity,from_role,to_role,gap_seconds
+TURN000002,TURN000003,1,1,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000005,TURN000006,1,1,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000006,TURN000007,1,1,Exploration and Evidence Evaluation,MD,DS,2.3
+TURN000009,TURN000010,1,1,Exploration and Evidence Evaluation,Teacher,HS,2.3
+TURN000010,TURN000011,1,1,Exploration and Evidence Evaluation,HS,MD,1.2
+TURN000011,TURN000012,1,1,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000012,TURN000013,1,1,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000013,TURN000014,1,1,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000014,TURN000015,1,1,Exploration and Evidence Evaluation,HS,Teacher,1.75
+TURN000015,TURN000016,1,1,Exploration and Evidence Evaluation,Teacher,HS,2.3
+TURN000016,TURN000017,1,1,Exploration and Evidence Evaluation,HS,MD,1.2
+TURN000017,TURN000018,1,1,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000018,TURN000019,1,1,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000019,TURN000020,1,1,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000020,TURN000021,1,1,Exploration and Evidence Evaluation,HS,Teacher,1.75
+TURN000021,TURN000022,1,1,Exploration and Evidence Evaluation,Teacher,HS,2.3
+TURN000022,TURN000023,1,1,Exploration and Evidence Evaluation,HS,MD,1.2
+TURN000023,TURN000024,1,1,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000024,TURN000025,1,1,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000025,TURN000026,1,1,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000027,TURN000028,1,1,Exploration and Evidence Evaluation,Teacher,HS,39.0
+TURN000028,TURN000029,1,1,Exploration and Evidence Evaluation,HS,DS,48.0
+TURN000030,TURN000031,1,1,Exploration and Evidence Evaluation,Teacher,HS,8.0
+TURN000031,TURN000032,1,1,Exploration and Evidence Evaluation,HS,DS,8.0
+TURN000032,TURN000033,1,1,Exploration and Evidence Evaluation,DS,HS,8.0
+TURN000033,TURN000034,1,1,Exploration and Evidence Evaluation,HS,MD,8.0
+TURN000051,TURN000052,1,1,High School Panel: Questions We Ask AI,HS,MD,4.0
+TURN000052,TURN000053,1,1,High School Panel: Questions We Ask AI,MD,HS,4.0
+TURN000053,TURN000054,1,1,High School Panel: Questions We Ask AI,HS,DS,4.0
+TURN000056,TURN000057,1,1,High School Panel: Questions We Ask AI,HS,MD,8.0
+TURN000057,TURN000058,1,1,High School Panel: Questions We Ask AI,MD,HS,8.0
+TURN000062,TURN000063,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,5.8
+TURN000063,TURN000064,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,MD,5.8
+TURN000064,TURN000065,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",MD,DS,5.8
+TURN000065,TURN000066,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,5.8
+TURN000066,TURN000067,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,5.8
+TURN000067,TURN000068,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,5.8
+TURN000068,TURN000069,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,5.8
+TURN000069,TURN000070,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,5.8
+TURN000072,TURN000073,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,4.0
+TURN000073,TURN000074,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,4.0
+TURN000074,TURN000075,1,1,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,MD,4.0
+TURN000076,TURN000077,1,2,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000079,TURN000080,1,2,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000080,TURN000081,1,2,Exploration and Evidence Evaluation,MD,DS,2.3
+TURN000082,TURN000083,1,2,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000083,TURN000084,1,2,Exploration and Evidence Evaluation,HS,MD,2.3
+TURN000084,TURN000085,1,2,Exploration and Evidence Evaluation,MD,HS,1.2
+TURN000085,TURN000086,1,2,Exploration and Evidence Evaluation,HS,DS,1.75
+TURN000086,TURN000087,1,2,Exploration and Evidence Evaluation,DS,HS,2.3
+TURN000087,TURN000088,1,2,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000088,TURN000089,1,2,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000089,TURN000090,1,2,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000090,TURN000091,1,2,Exploration and Evidence Evaluation,DS,MD,1.2
+TURN000091,TURN000092,1,2,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000092,TURN000093,1,2,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000093,TURN000094,1,2,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000094,TURN000095,1,2,Exploration and Evidence Evaluation,HS,Teacher,1.75
+TURN000095,TURN000096,1,2,Exploration and Evidence Evaluation,Teacher,HS,2.3
+TURN000096,TURN000097,1,2,Exploration and Evidence Evaluation,HS,MD,1.2
+TURN000097,TURN000098,1,2,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000099,TURN000100,1,2,Exploration and Evidence Evaluation,Teacher,HS,52.0
+TURN000100,TURN000101,1,2,Exploration and Evidence Evaluation,HS,DS,61.0
+TURN000102,TURN000103,1,2,Exploration and Evidence Evaluation,Teacher,HS,8.0
+TURN000103,TURN000104,1,2,Exploration and Evidence Evaluation,HS,MD,8.0
+TURN000104,TURN000105,1,2,Exploration and Evidence Evaluation,MD,HS,8.0
+TURN000106,TURN000107,1,2,High School Panel: Questions We Ask AI,HS,MD,4.0
+TURN000107,TURN000108,1,2,High School Panel: Questions We Ask AI,MD,HS,4.0
+TURN000108,TURN000109,1,2,High School Panel: Questions We Ask AI,HS,DS,4.0
+TURN000110,TURN000111,1,2,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,4.0
+TURN000111,TURN000112,1,2,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,4.0
+TURN000112,TURN000113,1,2,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,MD,4.0
+TURN000115,TURN000116,1,2,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,Teacher,8.0
+TURN000116,TURN000117,1,2,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",Teacher,HS,8.0
+TURN000118,TURN000119,1,3,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000121,TURN000122,1,3,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000122,TURN000123,1,3,Exploration and Evidence Evaluation,MD,DS,2.3
+TURN000124,TURN000125,1,3,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000125,TURN000126,1,3,Exploration and Evidence Evaluation,HS,MD,2.3
+TURN000126,TURN000127,1,3,Exploration and Evidence Evaluation,MD,HS,1.2
+TURN000127,TURN000128,1,3,Exploration and Evidence Evaluation,HS,DS,1.75
+TURN000128,TURN000129,1,3,Exploration and Evidence Evaluation,DS,HS,2.3
+TURN000129,TURN000130,1,3,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000130,TURN000131,1,3,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000131,TURN000132,1,3,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000132,TURN000133,1,3,Exploration and Evidence Evaluation,DS,MD,1.2
+TURN000133,TURN000134,1,3,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000134,TURN000135,1,3,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000135,TURN000136,1,3,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000136,TURN000137,1,3,Exploration and Evidence Evaluation,HS,Teacher,1.75
+TURN000137,TURN000138,1,3,Exploration and Evidence Evaluation,Teacher,HS,2.3
+TURN000138,TURN000139,1,3,Exploration and Evidence Evaluation,HS,MD,1.2
+TURN000139,TURN000140,1,3,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000141,TURN000142,1,3,Exploration and Evidence Evaluation,Teacher,HS,52.0
+TURN000142,TURN000143,1,3,Exploration and Evidence Evaluation,HS,DS,61.0
+TURN000144,TURN000145,1,3,Exploration and Evidence Evaluation,Teacher,HS,8.0
+TURN000145,TURN000146,1,3,Exploration and Evidence Evaluation,HS,MD,8.0
+TURN000146,TURN000147,1,3,Exploration and Evidence Evaluation,MD,HS,8.0
+TURN000148,TURN000149,1,3,High School Panel: Questions We Ask AI,HS,MD,4.0
+TURN000149,TURN000150,1,3,High School Panel: Questions We Ask AI,MD,HS,4.0
+TURN000150,TURN000151,1,3,High School Panel: Questions We Ask AI,HS,DS,4.0
+TURN000152,TURN000153,1,3,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,4.0
+TURN000153,TURN000154,1,3,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,4.0
+TURN000154,TURN000155,1,3,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,MD,4.0
+TURN000156,TURN000157,1,4,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000159,TURN000160,1,4,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000160,TURN000161,1,4,Exploration and Evidence Evaluation,MD,DS,2.3
+TURN000162,TURN000163,1,4,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000163,TURN000164,1,4,Exploration and Evidence Evaluation,HS,MD,2.3
+TURN000164,TURN000165,1,4,Exploration and Evidence Evaluation,MD,HS,1.2
+TURN000165,TURN000166,1,4,Exploration and Evidence Evaluation,HS,DS,1.75
+TURN000166,TURN000167,1,4,Exploration and Evidence Evaluation,DS,HS,2.3
+TURN000167,TURN000168,1,4,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000168,TURN000169,1,4,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000169,TURN000170,1,4,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000170,TURN000171,1,4,Exploration and Evidence Evaluation,DS,MD,1.2
+TURN000171,TURN000172,1,4,Exploration and Evidence Evaluation,MD,HS,1.75
+TURN000173,TURN000174,1,4,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000174,TURN000175,1,4,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000175,TURN000176,1,4,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000176,TURN000177,1,4,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000178,TURN000179,1,4,Exploration and Evidence Evaluation,Teacher,HS,39.0
+TURN000179,TURN000180,1,4,Exploration and Evidence Evaluation,HS,DS,48.0
+TURN000181,TURN000182,1,4,Exploration and Evidence Evaluation,Teacher,HS,8.0
+TURN000182,TURN000183,1,4,Exploration and Evidence Evaluation,HS,DS,8.0
+TURN000183,TURN000184,1,4,Exploration and Evidence Evaluation,DS,HS,8.0
+TURN000185,TURN000186,1,4,High School Panel: Questions We Ask AI,HS,MD,4.0
+TURN000186,TURN000187,1,4,High School Panel: Questions We Ask AI,MD,HS,4.0
+TURN000187,TURN000188,1,4,High School Panel: Questions We Ask AI,HS,DS,4.0
+TURN000189,TURN000190,1,4,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,4.0
+TURN000190,TURN000191,1,4,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,4.0
+TURN000191,TURN000192,1,4,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,MD,4.0
+TURN000193,TURN000194,1,5,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000196,TURN000197,1,5,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000197,TURN000198,1,5,Exploration and Evidence Evaluation,MD,DS,2.3
+TURN000199,TURN000200,1,5,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000200,TURN000201,1,5,Exploration and Evidence Evaluation,HS,MD,2.3
+TURN000201,TURN000202,1,5,Exploration and Evidence Evaluation,MD,HS,1.2
+TURN000202,TURN000203,1,5,Exploration and Evidence Evaluation,HS,DS,1.75
+TURN000203,TURN000204,1,5,Exploration and Evidence Evaluation,DS,HS,2.3
+TURN000204,TURN000205,1,5,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000205,TURN000206,1,5,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000206,TURN000207,1,5,Exploration and Evidence Evaluation,HS,MD,2.3
+TURN000207,TURN000208,1,5,Exploration and Evidence Evaluation,MD,DS,1.2
+TURN000208,TURN000209,1,5,Exploration and Evidence Evaluation,DS,HS,1.75
+TURN000210,TURN000211,1,5,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000211,TURN000212,1,5,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000212,TURN000213,1,5,Exploration and Evidence Evaluation,HS,MD,2.3
+TURN000213,TURN000214,1,5,Exploration and Evidence Evaluation,MD,DS,1.2
+TURN000215,TURN000216,1,5,Exploration and Evidence Evaluation,Teacher,HS,52.0
+TURN000216,TURN000217,1,5,Exploration and Evidence Evaluation,HS,DS,61.0
+TURN000218,TURN000219,1,5,Exploration and Evidence Evaluation,Teacher,HS,8.0
+TURN000219,TURN000220,1,5,Exploration and Evidence Evaluation,HS,DS,8.0
+TURN000220,TURN000221,1,5,Exploration and Evidence Evaluation,DS,HS,8.0
+TURN000222,TURN000223,1,5,High School Panel: Questions We Ask AI,HS,MD,4.0
+TURN000223,TURN000224,1,5,High School Panel: Questions We Ask AI,MD,HS,4.0
+TURN000224,TURN000225,1,5,High School Panel: Questions We Ask AI,HS,DS,4.0
+TURN000226,TURN000227,1,5,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,4.0
+TURN000227,TURN000228,1,5,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,4.0
+TURN000228,TURN000229,1,5,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,MD,4.0
+TURN000230,TURN000231,1,6,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000233,TURN000234,1,6,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000234,TURN000235,1,6,Exploration and Evidence Evaluation,MD,DS,2.3
+TURN000236,TURN000237,1,6,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000237,TURN000238,1,6,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000238,TURN000239,1,6,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000239,TURN000240,1,6,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000240,TURN000241,1,6,Exploration and Evidence Evaluation,MD,HS,2.3
+TURN000241,TURN000242,1,6,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000242,TURN000243,1,6,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000243,TURN000244,1,6,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000244,TURN000245,1,6,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000245,TURN000246,1,6,Exploration and Evidence Evaluation,HS,MD,1.75
+TURN000246,TURN000247,1,6,Exploration and Evidence Evaluation,MD,HS,2.3
+TURN000247,TURN000248,1,6,Exploration and Evidence Evaluation,HS,Teacher,1.2
+TURN000248,TURN000249,1,6,Exploration and Evidence Evaluation,Teacher,HS,1.75
+TURN000249,TURN000250,1,6,Exploration and Evidence Evaluation,HS,DS,2.3
+TURN000250,TURN000251,1,6,Exploration and Evidence Evaluation,DS,HS,1.2
+TURN000252,TURN000253,1,6,Exploration and Evidence Evaluation,Teacher,HS,52.0
+TURN000253,TURN000254,1,6,Exploration and Evidence Evaluation,HS,DS,61.0
+TURN000255,TURN000256,1,6,Exploration and Evidence Evaluation,Teacher,HS,8.0
+TURN000259,TURN000260,1,6,High School Panel: Questions We Ask AI,HS,MD,4.0
+TURN000260,TURN000261,1,6,High School Panel: Questions We Ask AI,MD,HS,4.0
+TURN000261,TURN000262,1,6,High School Panel: Questions We Ask AI,HS,DS,4.0
+TURN000263,TURN000264,1,6,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,DS,4.0
+TURN000264,TURN000265,1,6,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",DS,HS,4.0
+TURN000265,TURN000266,1,6,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",HS,MD,4.0
+TURN000268,TURN000269,2,1,Cross-Table Evidence Exchange,DS,HS,5.8
+TURN000269,TURN000270,2,1,Cross-Table Evidence Exchange,HS,Teacher,5.8
+TURN000270,TURN000271,2,1,Cross-Table Evidence Exchange,Teacher,DS,5.8
+TURN000271,TURN000272,2,1,Cross-Table Evidence Exchange,DS,Teacher,5.8
+TURN000272,TURN000273,2,1,Cross-Table Evidence Exchange,Teacher,HS,5.8
+TURN000273,TURN000274,2,1,Cross-Table Evidence Exchange,HS,Teacher,5.8
+TURN000274,TURN000275,2,1,Cross-Table Evidence Exchange,Teacher,DS,5.8
+TURN000275,TURN000276,2,1,Cross-Table Evidence Exchange,DS,Teacher,5.8
+TURN000276,TURN000277,2,1,Cross-Table Evidence Exchange,Teacher,HS,5.8
+TURN000277,TURN000278,2,1,Cross-Table Evidence Exchange,HS,Teacher,5.8
+TURN000281,TURN000282,2,1,Cross-Table Evidence Exchange,DS,Teacher,5.8
+TURN000285,TURN000286,2,1,Cross-Table Evidence Exchange,MD,HS,4.0
+TURN000286,TURN000287,2,1,Cross-Table Evidence Exchange,HS,DS,4.0
+TURN000312,TURN000313,2,1,End-of-Event Poster Presentations,HS,Teacher,5.8
+TURN000313,TURN000314,2,1,End-of-Event Poster Presentations,Teacher,HS,5.8
+TURN000316,TURN000317,2,1,End-of-Event Poster Presentations,DS,HS,5.8
+TURN000317,TURN000318,2,1,End-of-Event Poster Presentations,HS,DS,5.8
+TURN000320,TURN000321,2,1,End-of-Event Poster Presentations,Teacher,DS,5.8
+TURN000321,TURN000322,2,1,End-of-Event Poster Presentations,DS,Teacher,5.8
+TURN000324,TURN000325,2,1,End-of-Event Poster Presentations,HS,Teacher,5.8
+TURN000325,TURN000326,2,1,End-of-Event Poster Presentations,Teacher,HS,5.8
+TURN000334,TURN000335,2,1,End-of-Event Poster Presentations,Teacher,HS,3.0
+TURN000336,TURN000337,2,1,End-of-Event Poster Presentations,HS,MD,4.0
+TURN000340,TURN000341,2,1,End-of-Event Poster Presentations,Teacher,HS,8.0
+TURN000341,TURN000342,2,1,End-of-Event Poster Presentations,HS,MD,8.0
+TURN000342,TURN000343,2,1,End-of-Event Poster Presentations,MD,HS,8.0
+TURN000289,TURN000290,2,1,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000292,TURN000293,2,1,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000293,TURN000294,2,1,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000295,TURN000296,2,1,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000296,TURN000297,2,1,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000297,TURN000298,2,1,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000298,TURN000299,2,1,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000299,TURN000300,2,1,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000300,TURN000301,2,1,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000301,TURN000302,2,1,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000302,TURN000303,2,1,Poster Synthesis and Mentor Review,HS,MD,2.3
+TURN000303,TURN000304,2,1,Poster Synthesis and Mentor Review,MD,HS,1.2
+TURN000304,TURN000305,2,1,Poster Synthesis and Mentor Review,HS,DS,1.75
+TURN000305,TURN000306,2,1,Poster Synthesis and Mentor Review,DS,HS,2.3
+TURN000306,TURN000307,2,1,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000307,TURN000308,2,1,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000308,TURN000309,2,1,Poster Synthesis and Mentor Review,HS,MD,2.3
+TURN000309,TURN000310,2,1,Poster Synthesis and Mentor Review,MD,DS,1.2
+TURN000344,TURN000345,2,2,Cross-Table Evidence Exchange,HS,MD,4.0
+TURN000345,TURN000346,2,2,Cross-Table Evidence Exchange,MD,HS,4.0
+TURN000346,TURN000347,2,2,Cross-Table Evidence Exchange,HS,DS,4.0
+TURN000370,TURN000371,2,2,End-of-Event Poster Presentations,HS,Teacher,4.0
+TURN000371,TURN000372,2,2,End-of-Event Poster Presentations,Teacher,HS,4.0
+TURN000372,TURN000373,2,2,End-of-Event Poster Presentations,HS,MD,4.0
+TURN000374,TURN000375,2,2,End-of-Event Poster Presentations,Teacher,HS,8.0
+TURN000375,TURN000376,2,2,End-of-Event Poster Presentations,HS,Teacher,8.0
+TURN000348,TURN000349,2,2,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000351,TURN000352,2,2,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000352,TURN000353,2,2,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000354,TURN000355,2,2,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000355,TURN000356,2,2,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000356,TURN000357,2,2,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000357,TURN000358,2,2,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000358,TURN000359,2,2,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000359,TURN000360,2,2,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000360,TURN000361,2,2,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000361,TURN000362,2,2,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000362,TURN000363,2,2,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000363,TURN000364,2,2,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000364,TURN000365,2,2,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000365,TURN000366,2,2,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000366,TURN000367,2,2,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000367,TURN000368,2,2,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000368,TURN000369,2,2,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000378,TURN000379,2,3,Cross-Table Evidence Exchange,HS,MD,4.0
+TURN000379,TURN000380,2,3,Cross-Table Evidence Exchange,MD,HS,4.0
+TURN000380,TURN000381,2,3,Cross-Table Evidence Exchange,HS,DS,4.0
+TURN000408,TURN000409,2,3,End-of-Event Poster Presentations,HS,Teacher,4.0
+TURN000409,TURN000410,2,3,End-of-Event Poster Presentations,Teacher,HS,4.0
+TURN000410,TURN000411,2,3,End-of-Event Poster Presentations,HS,MD,4.0
+TURN000382,TURN000383,2,3,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000385,TURN000386,2,3,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000386,TURN000387,2,3,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000388,TURN000389,2,3,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000389,TURN000390,2,3,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000390,TURN000391,2,3,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000391,TURN000392,2,3,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000392,TURN000393,2,3,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000393,TURN000394,2,3,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000394,TURN000395,2,3,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000395,TURN000396,2,3,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000396,TURN000397,2,3,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000397,TURN000398,2,3,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000398,TURN000399,2,3,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000399,TURN000400,2,3,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000400,TURN000401,2,3,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000401,TURN000402,2,3,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000402,TURN000403,2,3,Poster Synthesis and Mentor Review,DS,MD,1.2
+TURN000404,TURN000405,2,3,Poster Synthesis and Mentor Review,Teacher,HS,8.0
+TURN000405,TURN000406,2,3,Poster Synthesis and Mentor Review,HS,DS,8.0
+TURN000406,TURN000407,2,3,Poster Synthesis and Mentor Review,DS,HS,8.0
+TURN000412,TURN000413,2,4,Cross-Table Evidence Exchange,HS,MD,4.0
+TURN000413,TURN000414,2,4,Cross-Table Evidence Exchange,MD,HS,4.0
+TURN000414,TURN000415,2,4,Cross-Table Evidence Exchange,HS,DS,4.0
+TURN000444,TURN000445,2,4,End-of-Event Poster Presentations,HS,Teacher,4.0
+TURN000445,TURN000446,2,4,End-of-Event Poster Presentations,Teacher,HS,4.0
+TURN000446,TURN000447,2,4,End-of-Event Poster Presentations,HS,MD,4.0
+TURN000416,TURN000417,2,4,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000419,TURN000420,2,4,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000420,TURN000421,2,4,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000423,TURN000424,2,4,Poster Synthesis and Mentor Review,Teacher,HS,2.3
+TURN000424,TURN000425,2,4,Poster Synthesis and Mentor Review,HS,MD,1.2
+TURN000425,TURN000426,2,4,Poster Synthesis and Mentor Review,MD,DS,1.75
+TURN000426,TURN000427,2,4,Poster Synthesis and Mentor Review,DS,HS,2.3
+TURN000430,TURN000431,2,4,Poster Synthesis and Mentor Review,HS,MD,1.2
+TURN000431,TURN000432,2,4,Poster Synthesis and Mentor Review,MD,DS,1.75
+TURN000432,TURN000433,2,4,Poster Synthesis and Mentor Review,DS,HS,2.3
+TURN000433,TURN000434,2,4,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000434,TURN000435,2,4,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000437,TURN000438,2,4,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000438,TURN000439,2,4,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000440,TURN000441,2,4,Poster Synthesis and Mentor Review,Teacher,HS,8.0
+TURN000441,TURN000442,2,4,Poster Synthesis and Mentor Review,HS,MD,8.0
+TURN000442,TURN000443,2,4,Poster Synthesis and Mentor Review,MD,HS,8.0
+TURN000448,TURN000449,2,5,Cross-Table Evidence Exchange,HS,MD,4.0
+TURN000449,TURN000450,2,5,Cross-Table Evidence Exchange,MD,HS,4.0
+TURN000450,TURN000451,2,5,Cross-Table Evidence Exchange,HS,DS,4.0
+TURN000452,TURN000453,2,5,Cross-Table Evidence Exchange,Teacher,HS,8.0
+TURN000453,TURN000454,2,5,Cross-Table Evidence Exchange,HS,MD,8.0
+TURN000454,TURN000455,2,5,Cross-Table Evidence Exchange,MD,HS,8.0
+TURN000477,TURN000478,2,5,End-of-Event Poster Presentations,HS,Teacher,4.0
+TURN000478,TURN000479,2,5,End-of-Event Poster Presentations,Teacher,HS,4.0
+TURN000479,TURN000480,2,5,End-of-Event Poster Presentations,HS,MD,4.0
+TURN000456,TURN000457,2,5,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000459,TURN000460,2,5,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000460,TURN000461,2,5,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000462,TURN000463,2,5,Poster Synthesis and Mentor Review,MD,HS,1.75
+TURN000463,TURN000464,2,5,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000464,TURN000465,2,5,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000466,TURN000467,2,5,Poster Synthesis and Mentor Review,HS,MD,2.3
+TURN000467,TURN000468,2,5,Poster Synthesis and Mentor Review,MD,DS,1.2
+TURN000468,TURN000469,2,5,Poster Synthesis and Mentor Review,DS,HS,1.75
+TURN000469,TURN000470,2,5,Poster Synthesis and Mentor Review,HS,MD,2.3
+TURN000470,TURN000471,2,5,Poster Synthesis and Mentor Review,MD,HS,1.2
+TURN000472,TURN000473,2,5,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000473,TURN000474,2,5,Poster Synthesis and Mentor Review,DS,MD,1.2
+TURN000474,TURN000475,2,5,Poster Synthesis and Mentor Review,MD,HS,1.75
+TURN000481,TURN000482,2,6,Cross-Table Evidence Exchange,HS,MD,4.0
+TURN000482,TURN000483,2,6,Cross-Table Evidence Exchange,MD,HS,4.0
+TURN000483,TURN000484,2,6,Cross-Table Evidence Exchange,HS,DS,4.0
+TURN000485,TURN000486,2,6,Cross-Table Evidence Exchange,Teacher,HS,8.0
+TURN000486,TURN000487,2,6,Cross-Table Evidence Exchange,HS,DS,8.0
+TURN000487,TURN000488,2,6,Cross-Table Evidence Exchange,DS,HS,8.0
+TURN000510,TURN000511,2,6,End-of-Event Poster Presentations,HS,Teacher,4.0
+TURN000511,TURN000512,2,6,End-of-Event Poster Presentations,Teacher,HS,4.0
+TURN000512,TURN000513,2,6,End-of-Event Poster Presentations,HS,MD,4.0
+TURN000489,TURN000490,2,6,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000492,TURN000493,2,6,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000493,TURN000494,2,6,Poster Synthesis and Mentor Review,MD,DS,2.3
+TURN000495,TURN000496,2,6,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000496,TURN000497,2,6,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000497,TURN000498,2,6,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000498,TURN000499,2,6,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000499,TURN000500,2,6,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000500,TURN000501,2,6,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000501,TURN000502,2,6,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000502,TURN000503,2,6,Poster Synthesis and Mentor Review,HS,DS,2.3
+TURN000503,TURN000504,2,6,Poster Synthesis and Mentor Review,DS,HS,1.2
+TURN000504,TURN000505,2,6,Poster Synthesis and Mentor Review,HS,MD,1.75
+TURN000505,TURN000506,2,6,Poster Synthesis and Mentor Review,MD,HS,2.3
+TURN000506,TURN000507,2,6,Poster Synthesis and Mentor Review,HS,Teacher,1.2
+TURN000507,TURN000508,2,6,Poster Synthesis and Mentor Review,Teacher,HS,1.75
+TURN000508,TURN000509,2,6,Poster Synthesis and Mentor Review,HS,DS,2.3

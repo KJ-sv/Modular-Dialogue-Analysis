@@ -1,0 +1,7 @@
+﻿activity_id,day,sequence,activity,format,scope,start_local,end_local,description
+D1-A1,1,1,Exploration and Evidence Evaluation,Table-based investigation,six tables,09:00,10:15,"Small-group evidence evaluation, AI claims, device and data uncertainty"
+D1-A2,1,2,High School Panel: Questions We Ask AI,High school panel,whole room,10:30,11:15,Student voices and panel responses with facilitated questions
+D1-A3,1,3,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",Lightning talk and Q&A,whole room,11:30,12:00,Short technical presentation followed by student and mentor questions
+D2-A1,2,1,Poster Synthesis and Mentor Review,Table-based poster preparation,six tables,09:00,10:15,"Teams revisit conclusions, limitations, evidence, and phrasing"
+D2-A2,2,2,Cross-Table Evidence Exchange,Cross-table discussion,whole room,11:00,11:50,"Students compare approaches, identify assumptions, and revise interpretations"
+D2-A3,2,3,End-of-Event Poster Presentations,Poster presentations and Q&A,whole room,14:00,15:00,Six team presentations followed by questions and closing remarks

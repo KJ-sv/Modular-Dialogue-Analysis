@@ -1,0 +1,12 @@
+check,status
+A_to_B_row_preservation,PASS
+B_dedup_accounting,PASS
+B_to_C_utterance_accounting,PASS
+C_to_D_turn_denominator,PASS
+A_is_export_not_Azure,PASS
+all_six_activities,PASS
+E_and_F_use_the_same_coding_module,PASS
+G_Appendix_A_rule_check,PASS
+Appendix_A_fictional_cases,PASS
+E_and_F_unit_construction,PASS
+fictional_conversations_traced_through_E_and_F,PASS

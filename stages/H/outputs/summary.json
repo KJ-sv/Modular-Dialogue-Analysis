@@ -1,0 +1,7 @@
+{
+  "checks": 11,
+  "failed": 0,
+  "note": "Technical checks on synthetic examples only; no empirical validity established",
+  "passed": 11,
+  "status": "PASS"
+}

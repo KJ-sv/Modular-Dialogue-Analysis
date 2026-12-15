@@ -1,0 +1,11 @@
+source_role,target_role,weight
+DS,HS,43
+DS,MD,6
+DS,Teacher,4
+HS,DS,62
+HS,MD,69
+HS,Teacher,33
+MD,DS,20
+MD,HS,43
+Teacher,DS,3
+Teacher,HS,73

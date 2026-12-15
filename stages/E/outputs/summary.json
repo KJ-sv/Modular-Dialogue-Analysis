@@ -1,0 +1,17 @@
+{
+  "episodes": 80,
+  "evidence_status": "Appendix A-aligned screening indicators; no independent semantic adjudication or researcher validation",
+  "proposed_code_frequencies": {
+    "AILR": 6,
+    "CAIE": 10,
+    "EA": 30,
+    "ECU": 10,
+    "ENG": 41,
+    "STEM": 28,
+    "SYS": 4,
+    "TC": 6
+  },
+  "sentences": 679,
+  "shared_coding_module": "shared_coding.py",
+  "thematic_eligible_episodes": 69
+}

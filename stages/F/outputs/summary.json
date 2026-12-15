@@ -1,0 +1,14 @@
+{
+  "candidate_windows_scoring_14_or_more": 1570,
+  "evidence_status": "Illustrative Appendix A screening; descriptors and levels require researcher-verified substantive uptake/joint-development evidence",
+  "proposed_level_counts": {
+    "0": 2,
+    "1": 17,
+    "2": 44,
+    "3": 5,
+    "4": 7
+  },
+  "shared_coding_module": "shared_coding.py",
+  "suppressed_overlapping_candidates": 1495,
+  "windows": 75
+}
