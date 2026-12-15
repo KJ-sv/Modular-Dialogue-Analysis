@@ -1,0 +1,21 @@
+{
+  "mode": "review",
+  "input_rows": 924,
+  "candidate_pairs": 1632,
+  "candidate_groups": 109,
+  "auto_accept_recommendations": 108,
+  "accepted_groups_applied": 0,
+  "rejected_groups": 0,
+  "pending_review_groups": 109,
+  "retained_rows": 924,
+  "removed_rows": 0,
+  "parameters": {
+    "time_window_seconds": 20.0,
+    "similarity_threshold": 0.9,
+    "exact_time_window_seconds": 12.0,
+    "minimum_words": 3,
+    "minimum_characters": 10,
+    "include_same_table": false
+  },
+  "interpretation": "Candidate groups are retrieval decisions, not proof of duplicate content. The decisions mode with human-reviewed decisions is recommended for the final corpus."
+}

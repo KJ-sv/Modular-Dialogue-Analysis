@@ -1,0 +1,51 @@
+utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D2T3_COPY_W2_ANN001,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,42.00,51.00,Speaker 51,"Welcome back. I'm <Lead-2>, your Day 2 lead. Please revisit your evidence and prepare a poster."
+D2T3_COPY_W2_ANN002,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,59.00,68.00,Speaker 51,Today we will compare team interpretations across tables and close with six poster presentations.
+D2T3_COPY_W2_ANN003,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,75.00,84.00,Speaker 51,"A well-supported limitation is a research finding, not a failure. Keep the questions that remain open."
+D2T3U001,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,309.90,315.14,Speaker 1,Welcome back to Table 3. We are revisiting our image classification questions.
+D2T3U002,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,316.89,321.02,Speaker 2,I am <HS-7>; I checked our notes from yesterday.
+D2T3U003,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,323.32,327.45,Speaker 5,"I am <HS-8>, and I have the poster draft."
+D2T3U004,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,328.65,333.52,Speaker 6,I am <HS-9>; I brought the questions we could not answer.
+D2T3U005,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,335.27,340.88,Speaker 3,I am <MD-3>; let us check whether the clinical implications are stated carefully.
+D2T3U006,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,343.18,348.05,Speaker 4,I am <DS-3>; I can review the evidence and figure labels.
+D2T3U007,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,539.25,543.75,Speaker 1,Yesterday we suspected the model might rely on background cues.
+D2T3U008,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,545.50,549.26,Speaker 6,We changed the backgrounds and several predictions shifted.
+D2T3U009,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,551.56,556.80,Speaker 4,"That is suggestive, but the small demonstration does not isolate every cause."
+D2T3U010,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,558.00,563.61,Speaker 2,We should include the exact image conditions and not just the final counts.
+D2T3U011,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,565.36,571.71,Speaker 3,This also shows why a classroom demonstration should not be used to assess a patient.
+D2T3U012,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,574.01,581.10,Speaker 5,I compared examples across skin tones but the groups are too small for a fair performance claim.
+D2T3U013,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,582.30,585.69,Speaker 1,How should the figure reflect that limitation?
+D2T3U014,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,587.44,591.57,Speaker 5,Show counts before percentages and label the comparison exploratory.
+D2T3U015,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,593.87,599.85,Speaker 4,Good. We can also describe what a larger and more representative dataset would require.
+D2T3U016,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,601.05,608.14,Speaker 6,Our first title said the classifier is biased. Can we say it may show uneven performance instead?
+D2T3U017,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,609.89,614.02,Speaker 3,That is more consistent with the evidence we collected.
+D2T3U018,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,616.32,621.93,Speaker 2,I would still raise the fairness question because uneven errors can matter clinically.
+D2T3U019,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,623.13,627.63,Speaker 1,Can we combine those two points without overstating the test?
+D2T3U020,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,629.38,634.99,Speaker 6,"Yes: we observed changes, cannot establish causes, and should test for subgroup differences."
+D2T3U021,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,637.29,642.90,Speaker 4,Let us preserve that wording and add the data limitations beneath the chart.
+D2T3U022,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,644.10,650.45,Speaker 3,"And describe the consequences of an incorrect classification as possible risks, not outcomes we measured."
+FX-09-U01,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,2233.00,2242.00,Speaker 1,Show me where your poster draft stands now.
+FX-09-U02,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,2250.00,2259.00,Speaker 2,We tested the AI classifier with rare cases because the training set omitted many examples. A high threshold caused more false negatives for those cases.
+FX-09-U03,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,2267.00,2276.00,Speaker 4,Those rare cases change the false-negative balance because a higher classification threshold can miss sick patients. We could compare two thresholds and calculate sensitivity.
+FX-09-U04,REC_D2_T3,2,3,Poster Synthesis and Mentor Review,2284.00,2293.00,Speaker 2,We revised our test plan to compare both classification thresholds and explain the false-negative tradeoff in the final poster.
+D2T3_COPY_W2_D2-A2_U001,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7205.00,7213.20,Speaker 51,I am <Lead-2>. We will hear one question from each table before finalizing the posters.
+D2T3_COPY_W2_D2-A2_U002,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7219.00,7227.20,Speaker 52,I am <HS-2> from Table 1. We separated measurement consistency from accuracy; how can we show both limits clearly?
+D2T3_COPY_W2_D2-A2_U003,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7233.00,7241.20,Speaker 53,I am <DS-2> from Table 2. A short legend could show what was observed and what was not measured.
+D2T3_COPY_W2_D2-A2_U004,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7247.00,7255.20,Speaker 54,I am <HS-5> from Table 2. Our chatbot summary seemed complete until we checked a missing exclusion criterion.
+D2T3_COPY_W2_D2-A2_U005,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7261.00,7269.20,Speaker 55,I am <MD-3> from Table 3. How did that missing criterion affect the conclusion?
+D2T3_COPY_W2_D2-A2_U006,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7275.00,7283.20,Speaker 54,"It narrowed the population for which the claim could apply, so we rewrote the recommendation."
+D2T3_COPY_W2_D2-A2_U007,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7289.00,7297.20,Speaker 56,"I am <HS-9> from Table 3. Our image examples looked accurate, but the selection of examples was too limited."
+D2T3_COPY_W2_D2-A2_U008,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7303.00,7311.20,Speaker 57,I am <HS-11> from Table 4. We had the same problem with which patient needs were represented.
+D2T3_COPY_W2_D2-A2_U009,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7317.00,7325.20,Speaker 58,"I am <MD-5>, the physician at Table 5. Can those limits be stated in the main conclusion rather than only a footnote?"
+D2T3_COPY_W2_D2-A2_U010,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7331.00,7339.20,Speaker 57,Yes. We decided to make the limitation part of the headline.
+D2T3_COPY_W2_D2-A2_U011,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7345.00,7353.20,Speaker 59,I am <HS-14> from Table 5. We want readers to distinguish a useful summary from a verified clinical fact.
+D2T3_COPY_W2_D2-A2_U012,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7359.00,7367.20,Speaker 60,I am <DS-6> from Table 6. We can label verified sources separately from generated wording.
+D2T3_COPY_W2_D2-A2_U013,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7373.00,7381.20,Speaker 61,I am <HS-18> from Table 6. Our graphs should also explain which observations were excluded.
+D2T3_COPY_W2_D2-A2_U014,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7387.00,7395.20,Speaker 51,Do any of these suggestions change another table’s decision?
+D2T3_COPY_W2_D2-A2_U015,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7401.00,7409.20,Speaker 52,Yes. I will add a limitation headline like Table 4 proposed.
+D2T3_COPY_W2_D2-A2_U016,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7415.00,7423.20,Speaker 54,And I will add a source column like Table 6 described.
+D2T3_D2-A2_SIDE01,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7420.00,7428.00,Speaker 2,A different table questioned the group average. Our draft also needs a subgroup view.
+D2T3_COPY_W2_D2-A2_U017,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7429.00,7437.20,Speaker 51,Those are concrete revisions. Please record the reasons beside the changes.
+D2T3_D2-A2_SIDE02,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7432.00,7440.00,Speaker 3,What should we revise rather than merely add to the notes?
+D2T3_D2-A2_SIDE03,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7444.00,7452.00,Speaker 5,We should revise our conclusion to say the evidence is incomplete.
+D2T3_D2-A2_SIDE04,REC_D2_T3,2,3,Cross-Table Evidence Exchange,7456.00,7464.00,Speaker 4,I agree. The plot should show both sample size and missing values.

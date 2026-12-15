@@ -1,0 +1,348 @@
+﻿Day,Table,Source CSV,Original Speaker,Assigned Case ID,Role,Confidence,Basis,Turns,Words
+1,1,Day1_Table1_clip1.csv,Speaker 1,T1_Teacher-1,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,7,80
+1,1,Day1_Table1_clip1.csv,Speaker 2,T1_HS-1,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,107
+1,1,Day1_Table1_clip1.csv,Speaker 3,T1_MD-1,MD,Known fictional fixture,Synthetic fixture speaker assignment,5,68
+1,1,Day1_Table1_clip1.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,57
+1,1,Day1_Table1_clip1.csv,Speaker 4,T1_DS-1,DS,Known fictional fixture,Synthetic fixture speaker assignment,6,94
+1,1,Day1_Table1_clip1.csv,Speaker 5,T1_HS-2,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,51
+1,1,Day1_Table1_clip1.csv,Speaker 6,T1_HS-3,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,68
+1,1,Day1_Table1_clip1.csv,Speaker 7,T1_Lead-1,Lead,Known fictional fixture,Synthetic fixture speaker assignment,1,17
+1,1,Day1_Table1_clip2.csv,Speaker 2,T1_HS-1,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,83
+1,1,Day1_Table1_clip2.csv,Speaker 3,T1_MD-1,MD,Known fictional fixture,Synthetic fixture speaker assignment,3,46
+1,1,Day1_Table1_clip2.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,5,60
+1,1,Day1_Table1_clip2.csv,Speaker 32,HS-1,HS,Known fictional fixture,Synthetic whole-room fixture,3,56
+1,1,Day1_Table1_clip2.csv,Speaker 33,HS-5,HS,Known fictional fixture,Synthetic whole-room fixture,2,36
+1,1,Day1_Table1_clip2.csv,Speaker 34,HS-9,HS,Known fictional fixture,Synthetic whole-room fixture,2,39
+1,1,Day1_Table1_clip2.csv,Speaker 35,HS-10,HS,Known fictional fixture,Synthetic whole-room fixture,2,38
+1,1,Day1_Table1_clip2.csv,Speaker 36,HS-16,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+1,1,Day1_Table1_clip2.csv,Speaker 4,T1_DS-1,DS,Known fictional fixture,Synthetic fixture speaker assignment,2,26
+1,1,Day1_Table1_clip2.csv,Speaker 41,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,31
+1,1,Day1_Table1_clip2.csv,Speaker 42,DS-3,DS,Known fictional fixture,Synthetic whole-room fixture,8,141
+1,1,Day1_Table1_clip2.csv,Speaker 43,HS-7,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,1,Day1_Table1_clip2.csv,Speaker 44,MD-2,MD,Known fictional fixture,Synthetic whole-room fixture,1,19
+1,1,Day1_Table1_clip2.csv,Speaker 45,HS-4,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,1,Day1_Table1_clip2.csv,Speaker 5,T1_HS-2,HS,Known fictional fixture,Synthetic fixture speaker assignment,2,28
+1,1,Day1_Table1_clip2.csv,Speaker 6,T1_HS-3,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,14
+1,2,Day1_Table2_clip1.csv,Speaker 1,T2_Teacher-2,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,6,64
+1,2,Day1_Table2_clip1.csv,Speaker 2,T2_HS-4,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,85
+1,2,Day1_Table2_clip1.csv,Speaker 3,T2_MD-2,MD,Known fictional fixture,Synthetic fixture speaker assignment,5,69
+1,2,Day1_Table2_clip1.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,57
+1,2,Day1_Table2_clip1.csv,Speaker 4,T2_DS-2,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,74
+1,2,Day1_Table2_clip1.csv,Speaker 5,T2_HS-5,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,53
+1,2,Day1_Table2_clip1.csv,Speaker 6,T2_HS-6,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,47
+1,2,Day1_Table2_clip2.csv,Speaker 2,T2_HS-4,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,58
+1,2,Day1_Table2_clip2.csv,Speaker 3,T2_MD-2,MD,Known fictional fixture,Synthetic fixture speaker assignment,2,22
+1,2,Day1_Table2_clip2.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,5,60
+1,2,Day1_Table2_clip2.csv,Speaker 32,HS-1,HS,Known fictional fixture,Synthetic whole-room fixture,3,56
+1,2,Day1_Table2_clip2.csv,Speaker 33,HS-5,HS,Known fictional fixture,Synthetic whole-room fixture,2,36
+1,2,Day1_Table2_clip2.csv,Speaker 34,HS-9,HS,Known fictional fixture,Synthetic whole-room fixture,2,39
+1,2,Day1_Table2_clip2.csv,Speaker 35,HS-10,HS,Known fictional fixture,Synthetic whole-room fixture,2,38
+1,2,Day1_Table2_clip2.csv,Speaker 36,HS-16,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+1,2,Day1_Table2_clip2.csv,Speaker 4,T2_DS-2,DS,Known fictional fixture,Synthetic fixture speaker assignment,2,26
+1,2,Day1_Table2_clip2.csv,Speaker 41,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,31
+1,2,Day1_Table2_clip2.csv,Speaker 42,DS-3,DS,Known fictional fixture,Synthetic whole-room fixture,8,141
+1,2,Day1_Table2_clip2.csv,Speaker 43,HS-7,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,2,Day1_Table2_clip2.csv,Speaker 44,MD-2,MD,Known fictional fixture,Synthetic whole-room fixture,1,19
+1,2,Day1_Table2_clip2.csv,Speaker 45,HS-4,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,2,Day1_Table2_clip2.csv,Speaker 5,T2_HS-5,HS,Known fictional fixture,Synthetic fixture speaker assignment,2,28
+1,2,Day1_Table2_clip2.csv,Speaker 6,T2_HS-6,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,14
+1,3,Day1_Table3_clip1.csv,Speaker 1,T3_Teacher-3,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,6,63
+1,3,Day1_Table3_clip1.csv,Speaker 2,T3_HS-7,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,97
+1,3,Day1_Table3_clip1.csv,Speaker 3,T3_MD-3,MD,Known fictional fixture,Synthetic fixture speaker assignment,5,71
+1,3,Day1_Table3_clip1.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,57
+1,3,Day1_Table3_clip1.csv,Speaker 4,T3_DS-3,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,64
+1,3,Day1_Table3_clip1.csv,Speaker 5,T3_HS-8,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,44
+1,3,Day1_Table3_clip1.csv,Speaker 6,T3_HS-9,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,44
+1,3,Day1_Table3_clip2.csv,Speaker 2,T3_HS-7,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+1,3,Day1_Table3_clip2.csv,Speaker 3,T3_MD-3,MD,Known fictional fixture,Synthetic fixture speaker assignment,2,22
+1,3,Day1_Table3_clip2.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,5,60
+1,3,Day1_Table3_clip2.csv,Speaker 32,HS-1,HS,Known fictional fixture,Synthetic whole-room fixture,3,56
+1,3,Day1_Table3_clip2.csv,Speaker 33,HS-5,HS,Known fictional fixture,Synthetic whole-room fixture,2,36
+1,3,Day1_Table3_clip2.csv,Speaker 34,HS-9,HS,Known fictional fixture,Synthetic whole-room fixture,2,39
+1,3,Day1_Table3_clip2.csv,Speaker 35,HS-10,HS,Known fictional fixture,Synthetic whole-room fixture,2,38
+1,3,Day1_Table3_clip2.csv,Speaker 36,HS-16,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+1,3,Day1_Table3_clip2.csv,Speaker 4,T3_DS-3,DS,Known fictional fixture,Synthetic fixture speaker assignment,2,26
+1,3,Day1_Table3_clip2.csv,Speaker 41,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,31
+1,3,Day1_Table3_clip2.csv,Speaker 42,DS-3,DS,Known fictional fixture,Synthetic whole-room fixture,8,141
+1,3,Day1_Table3_clip2.csv,Speaker 43,HS-7,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,3,Day1_Table3_clip2.csv,Speaker 44,MD-2,MD,Known fictional fixture,Synthetic whole-room fixture,1,19
+1,3,Day1_Table3_clip2.csv,Speaker 45,HS-4,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,3,Day1_Table3_clip2.csv,Speaker 5,T3_HS-8,HS,Known fictional fixture,Synthetic fixture speaker assignment,2,28
+1,3,Day1_Table3_clip2.csv,Speaker 6,T3_HS-9,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,14
+1,4,Day1_Table4_clip1.csv,Speaker 1,T4_Teacher-4,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,7,74
+1,4,Day1_Table4_clip1.csv,Speaker 2,T4_HS-10,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,77
+1,4,Day1_Table4_clip1.csv,Speaker 3,T4_MD-4,MD,Known fictional fixture,Synthetic fixture speaker assignment,3,39
+1,4,Day1_Table4_clip1.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,57
+1,4,Day1_Table4_clip1.csv,Speaker 4,T4_DS-4,DS,Known fictional fixture,Synthetic fixture speaker assignment,6,95
+1,4,Day1_Table4_clip1.csv,Speaker 5,T4_HS-11,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,45
+1,4,Day1_Table4_clip1.csv,Speaker 6,T4_HS-12,HS,Known fictional fixture,Synthetic fixture speaker assignment,5,56
+1,4,Day1_Table4_clip2.csv,Speaker 2,T4_HS-10,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+1,4,Day1_Table4_clip2.csv,Speaker 3,T4_MD-4,MD,Known fictional fixture,Synthetic fixture speaker assignment,2,22
+1,4,Day1_Table4_clip2.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,5,60
+1,4,Day1_Table4_clip2.csv,Speaker 32,HS-1,HS,Known fictional fixture,Synthetic whole-room fixture,3,56
+1,4,Day1_Table4_clip2.csv,Speaker 33,HS-5,HS,Known fictional fixture,Synthetic whole-room fixture,2,36
+1,4,Day1_Table4_clip2.csv,Speaker 34,HS-9,HS,Known fictional fixture,Synthetic whole-room fixture,2,39
+1,4,Day1_Table4_clip2.csv,Speaker 35,HS-10,HS,Known fictional fixture,Synthetic whole-room fixture,2,38
+1,4,Day1_Table4_clip2.csv,Speaker 36,HS-16,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+1,4,Day1_Table4_clip2.csv,Speaker 4,T4_DS-4,DS,Known fictional fixture,Synthetic fixture speaker assignment,2,26
+1,4,Day1_Table4_clip2.csv,Speaker 41,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,31
+1,4,Day1_Table4_clip2.csv,Speaker 42,DS-3,DS,Known fictional fixture,Synthetic whole-room fixture,8,141
+1,4,Day1_Table4_clip2.csv,Speaker 43,HS-7,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,4,Day1_Table4_clip2.csv,Speaker 44,MD-2,MD,Known fictional fixture,Synthetic whole-room fixture,1,19
+1,4,Day1_Table4_clip2.csv,Speaker 45,HS-4,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,4,Day1_Table4_clip2.csv,Speaker 5,T4_HS-11,HS,Known fictional fixture,Synthetic fixture speaker assignment,2,28
+1,4,Day1_Table4_clip2.csv,Speaker 6,T4_HS-12,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,14
+1,5,Day1_Table5_clip1.csv,Speaker 1,T5_Teacher-5,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,6,61
+1,5,Day1_Table5_clip1.csv,Speaker 2,T5_HS-13,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,98
+1,5,Day1_Table5_clip1.csv,Speaker 3,T5_MD-5,MD,Known fictional fixture,Synthetic fixture speaker assignment,4,50
+1,5,Day1_Table5_clip1.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,57
+1,5,Day1_Table5_clip1.csv,Speaker 4,T5_DS-5,DS,Known fictional fixture,Synthetic fixture speaker assignment,6,92
+1,5,Day1_Table5_clip1.csv,Speaker 5,T5_HS-14,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,33
+1,5,Day1_Table5_clip1.csv,Speaker 6,T5_HS-15,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,36
+1,5,Day1_Table5_clip2.csv,Speaker 2,T5_HS-13,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+1,5,Day1_Table5_clip2.csv,Speaker 3,T5_MD-5,MD,Known fictional fixture,Synthetic fixture speaker assignment,2,22
+1,5,Day1_Table5_clip2.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,5,60
+1,5,Day1_Table5_clip2.csv,Speaker 32,HS-1,HS,Known fictional fixture,Synthetic whole-room fixture,3,56
+1,5,Day1_Table5_clip2.csv,Speaker 33,HS-5,HS,Known fictional fixture,Synthetic whole-room fixture,2,36
+1,5,Day1_Table5_clip2.csv,Speaker 34,HS-9,HS,Known fictional fixture,Synthetic whole-room fixture,2,39
+1,5,Day1_Table5_clip2.csv,Speaker 35,HS-10,HS,Known fictional fixture,Synthetic whole-room fixture,2,38
+1,5,Day1_Table5_clip2.csv,Speaker 36,HS-16,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+1,5,Day1_Table5_clip2.csv,Speaker 4,T5_DS-5,DS,Known fictional fixture,Synthetic fixture speaker assignment,2,26
+1,5,Day1_Table5_clip2.csv,Speaker 41,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,31
+1,5,Day1_Table5_clip2.csv,Speaker 42,DS-3,DS,Known fictional fixture,Synthetic whole-room fixture,8,141
+1,5,Day1_Table5_clip2.csv,Speaker 43,HS-7,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,5,Day1_Table5_clip2.csv,Speaker 44,MD-2,MD,Known fictional fixture,Synthetic whole-room fixture,1,19
+1,5,Day1_Table5_clip2.csv,Speaker 45,HS-4,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,5,Day1_Table5_clip2.csv,Speaker 5,T5_HS-14,HS,Known fictional fixture,Synthetic fixture speaker assignment,2,28
+1,5,Day1_Table5_clip2.csv,Speaker 6,T5_HS-15,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,14
+1,6,Day1_Table6_clip1.csv,Speaker 1,T6_Teacher-6,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,7,62
+1,6,Day1_Table6_clip1.csv,Speaker 2,T6_HS-16,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,57
+1,6,Day1_Table6_clip1.csv,Speaker 3,T6_MD-6,MD,Known fictional fixture,Synthetic fixture speaker assignment,3,40
+1,6,Day1_Table6_clip1.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,57
+1,6,Day1_Table6_clip1.csv,Speaker 4,T6_DS-6,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,57
+1,6,Day1_Table6_clip1.csv,Speaker 5,T6_HS-17,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,42
+1,6,Day1_Table6_clip1.csv,Speaker 6,T6_HS-18,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,40
+1,6,Day1_Table6_clip2.csv,Speaker 2,T6_HS-16,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+1,6,Day1_Table6_clip2.csv,Speaker 3,T6_MD-6,MD,Known fictional fixture,Synthetic fixture speaker assignment,2,22
+1,6,Day1_Table6_clip2.csv,Speaker 31,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,5,60
+1,6,Day1_Table6_clip2.csv,Speaker 32,HS-1,HS,Known fictional fixture,Synthetic whole-room fixture,3,56
+1,6,Day1_Table6_clip2.csv,Speaker 33,HS-5,HS,Known fictional fixture,Synthetic whole-room fixture,2,36
+1,6,Day1_Table6_clip2.csv,Speaker 34,HS-9,HS,Known fictional fixture,Synthetic whole-room fixture,2,39
+1,6,Day1_Table6_clip2.csv,Speaker 35,HS-10,HS,Known fictional fixture,Synthetic whole-room fixture,2,38
+1,6,Day1_Table6_clip2.csv,Speaker 36,HS-16,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+1,6,Day1_Table6_clip2.csv,Speaker 4,T6_DS-6,DS,Known fictional fixture,Synthetic fixture speaker assignment,2,26
+1,6,Day1_Table6_clip2.csv,Speaker 41,Lead-1,Lead,Known fictional fixture,Synthetic whole-room fixture,3,31
+1,6,Day1_Table6_clip2.csv,Speaker 42,DS-3,DS,Known fictional fixture,Synthetic whole-room fixture,8,141
+1,6,Day1_Table6_clip2.csv,Speaker 43,HS-7,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,6,Day1_Table6_clip2.csv,Speaker 44,MD-2,MD,Known fictional fixture,Synthetic whole-room fixture,1,19
+1,6,Day1_Table6_clip2.csv,Speaker 45,HS-4,HS,Known fictional fixture,Synthetic whole-room fixture,2,31
+1,6,Day1_Table6_clip2.csv,Speaker 5,T6_HS-17,HS,Known fictional fixture,Synthetic fixture speaker assignment,2,28
+1,6,Day1_Table6_clip2.csv,Speaker 6,T6_HS-18,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,14
+2,1,Day2_Table1_clip1.csv,Speaker 1,T1_Teacher-1,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,4,48
+2,1,Day2_Table1_clip1.csv,Speaker 2,T1_HS-1,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,51
+2,1,Day2_Table1_clip1.csv,Speaker 3,T1_MD-1,MD,Known fictional fixture,Synthetic fixture speaker assignment,5,56
+2,1,Day2_Table1_clip1.csv,Speaker 4,T1_DS-1,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,67
+2,1,Day2_Table1_clip1.csv,Speaker 5,T1_HS-2,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,50
+2,1,Day2_Table1_clip1.csv,Speaker 51,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,6,81
+2,1,Day2_Table1_clip1.csv,Speaker 52,WR_DS_52,DS,Known fictional fixture,Synthetic whole-room fixture,2,30
+2,1,Day2_Table1_clip1.csv,Speaker 53,WR_HS_53,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,1,Day2_Table1_clip1.csv,Speaker 54,WR_Teacher_54,Teacher,Known fictional fixture,Synthetic whole-room fixture,3,44
+2,1,Day2_Table1_clip1.csv,Speaker 55,WR_DS_55,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,1,Day2_Table1_clip1.csv,Speaker 56,WR_HS_56,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,1,Day2_Table1_clip1.csv,Speaker 57,WR_Teacher_57,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,28
+2,1,Day2_Table1_clip1.csv,Speaker 58,WR_DS_58,DS,Known fictional fixture,Synthetic whole-room fixture,1,22
+2,1,Day2_Table1_clip1.csv,Speaker 59,WR_HS_59,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,1,Day2_Table1_clip1.csv,Speaker 6,T1_HS-3,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,54
+2,1,Day2_Table1_clip1.csv,Speaker 60,WR_Teacher_60,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,1,Day2_Table1_clip1.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,1,Day2_Table1_clip2.csv,Speaker 1,T1_Teacher-1,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,2,16
+2,1,Day2_Table1_clip2.csv,Speaker 2,T1_HS-1,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,76
+2,1,Day2_Table1_clip2.csv,Speaker 3,T1_MD-1,MD,Known fictional fixture,Synthetic fixture speaker assignment,2,34
+2,1,Day2_Table1_clip2.csv,Speaker 6,T1_HS-3,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,12
+2,1,Day2_Table1_clip2.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,7,52
+2,1,Day2_Table1_clip2.csv,Speaker 62,WR_HS_62,HS,Known fictional fixture,Synthetic whole-room fixture,2,40
+2,1,Day2_Table1_clip2.csv,Speaker 63,WR_Teacher_63,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,1,Day2_Table1_clip2.csv,Speaker 64,WR_DS_64,DS,Known fictional fixture,Synthetic whole-room fixture,2,37
+2,1,Day2_Table1_clip2.csv,Speaker 65,WR_HS_65,HS,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,1,Day2_Table1_clip2.csv,Speaker 66,WR_Teacher_66,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,33
+2,1,Day2_Table1_clip2.csv,Speaker 67,WR_DS_67,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,1,Day2_Table1_clip2.csv,Speaker 68,WR_HS_68,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+2,1,Day2_Table1_clip2.csv,Speaker 69,WR_Teacher_69,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,18
+2,1,Day2_Table1_clip2.csv,Speaker 70,WR_HS_70,HS,Known fictional fixture,Synthetic presentation fixture,2,34
+2,1,Day2_Table1_clip2.csv,Speaker 71,WR_HS_71,HS,Known fictional fixture,Synthetic presentation fixture,1,15
+2,1,Day2_Table1_clip2.csv,Speaker 72,WR_HS_72,HS,Known fictional fixture,Synthetic presentation fixture,2,29
+2,1,Day2_Table1_clip2.csv,Speaker 73,WR_HS_73,HS,Known fictional fixture,Synthetic presentation fixture,1,16
+2,2,Day2_Table2_clip1.csv,Speaker 1,T2_Teacher-2,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,4,36
+2,2,Day2_Table2_clip1.csv,Speaker 2,T2_HS-4,HS,Known fictional fixture,Synthetic fixture speaker assignment,5,57
+2,2,Day2_Table2_clip1.csv,Speaker 3,T2_MD-2,MD,Known fictional fixture,Synthetic fixture speaker assignment,4,45
+2,2,Day2_Table2_clip1.csv,Speaker 4,T2_DS-2,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,58
+2,2,Day2_Table2_clip1.csv,Speaker 5,T2_HS-5,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,48
+2,2,Day2_Table2_clip1.csv,Speaker 51,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,6,81
+2,2,Day2_Table2_clip1.csv,Speaker 52,WR_DS_52,DS,Known fictional fixture,Synthetic whole-room fixture,2,30
+2,2,Day2_Table2_clip1.csv,Speaker 53,WR_HS_53,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,2,Day2_Table2_clip1.csv,Speaker 54,WR_Teacher_54,Teacher,Known fictional fixture,Synthetic whole-room fixture,3,44
+2,2,Day2_Table2_clip1.csv,Speaker 55,WR_DS_55,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,2,Day2_Table2_clip1.csv,Speaker 56,WR_HS_56,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,2,Day2_Table2_clip1.csv,Speaker 57,WR_Teacher_57,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,28
+2,2,Day2_Table2_clip1.csv,Speaker 58,WR_DS_58,DS,Known fictional fixture,Synthetic whole-room fixture,1,22
+2,2,Day2_Table2_clip1.csv,Speaker 59,WR_HS_59,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,2,Day2_Table2_clip1.csv,Speaker 6,T2_HS-6,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,45
+2,2,Day2_Table2_clip1.csv,Speaker 60,WR_Teacher_60,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,2,Day2_Table2_clip1.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,2,Day2_Table2_clip2.csv,Speaker 1,T2_Teacher-2,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,3,27
+2,2,Day2_Table2_clip2.csv,Speaker 2,T2_HS-4,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,25
+2,2,Day2_Table2_clip2.csv,Speaker 3,T2_MD-2,MD,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+2,2,Day2_Table2_clip2.csv,Speaker 6,T2_HS-6,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,12
+2,2,Day2_Table2_clip2.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,7,52
+2,2,Day2_Table2_clip2.csv,Speaker 62,WR_HS_62,HS,Known fictional fixture,Synthetic whole-room fixture,2,40
+2,2,Day2_Table2_clip2.csv,Speaker 63,WR_Teacher_63,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,2,Day2_Table2_clip2.csv,Speaker 64,WR_DS_64,DS,Known fictional fixture,Synthetic whole-room fixture,2,37
+2,2,Day2_Table2_clip2.csv,Speaker 65,WR_HS_65,HS,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,2,Day2_Table2_clip2.csv,Speaker 66,WR_Teacher_66,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,33
+2,2,Day2_Table2_clip2.csv,Speaker 67,WR_DS_67,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,2,Day2_Table2_clip2.csv,Speaker 68,WR_HS_68,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+2,2,Day2_Table2_clip2.csv,Speaker 69,WR_Teacher_69,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,18
+2,2,Day2_Table2_clip2.csv,Speaker 70,WR_HS_70,HS,Known fictional fixture,Synthetic presentation fixture,2,34
+2,2,Day2_Table2_clip2.csv,Speaker 71,WR_HS_71,HS,Known fictional fixture,Synthetic presentation fixture,1,15
+2,2,Day2_Table2_clip2.csv,Speaker 72,WR_HS_72,HS,Known fictional fixture,Synthetic presentation fixture,2,29
+2,2,Day2_Table2_clip2.csv,Speaker 73,WR_HS_73,HS,Known fictional fixture,Synthetic presentation fixture,1,16
+2,3,Day2_Table3_clip1.csv,Speaker 1,T3_Teacher-3,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,5,47
+2,3,Day2_Table3_clip1.csv,Speaker 2,T3_HS-7,HS,Known fictional fixture,Synthetic fixture speaker assignment,6,93
+2,3,Day2_Table3_clip1.csv,Speaker 3,T3_MD-3,MD,Known fictional fixture,Synthetic fixture speaker assignment,5,63
+2,3,Day2_Table3_clip1.csv,Speaker 4,T3_DS-3,DS,Known fictional fixture,Synthetic fixture speaker assignment,6,86
+2,3,Day2_Table3_clip1.csv,Speaker 5,T3_HS-8,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,46
+2,3,Day2_Table3_clip1.csv,Speaker 51,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,6,81
+2,3,Day2_Table3_clip1.csv,Speaker 52,WR_DS_52,DS,Known fictional fixture,Synthetic whole-room fixture,2,30
+2,3,Day2_Table3_clip1.csv,Speaker 53,WR_HS_53,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,3,Day2_Table3_clip1.csv,Speaker 54,WR_Teacher_54,Teacher,Known fictional fixture,Synthetic whole-room fixture,3,44
+2,3,Day2_Table3_clip1.csv,Speaker 55,WR_DS_55,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,3,Day2_Table3_clip1.csv,Speaker 56,WR_HS_56,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,3,Day2_Table3_clip1.csv,Speaker 57,WR_Teacher_57,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,28
+2,3,Day2_Table3_clip1.csv,Speaker 58,WR_DS_58,DS,Known fictional fixture,Synthetic whole-room fixture,1,22
+2,3,Day2_Table3_clip1.csv,Speaker 59,WR_HS_59,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,3,Day2_Table3_clip1.csv,Speaker 6,T3_HS-9,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,49
+2,3,Day2_Table3_clip1.csv,Speaker 60,WR_Teacher_60,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,3,Day2_Table3_clip1.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,3,Day2_Table3_clip2.csv,Speaker 1,T3_Teacher-3,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,1,9
+2,3,Day2_Table3_clip2.csv,Speaker 2,T3_HS-7,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,16
+2,3,Day2_Table3_clip2.csv,Speaker 3,T3_MD-3,MD,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+2,3,Day2_Table3_clip2.csv,Speaker 6,T3_HS-9,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,12
+2,3,Day2_Table3_clip2.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,7,52
+2,3,Day2_Table3_clip2.csv,Speaker 62,WR_HS_62,HS,Known fictional fixture,Synthetic whole-room fixture,2,40
+2,3,Day2_Table3_clip2.csv,Speaker 63,WR_Teacher_63,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,3,Day2_Table3_clip2.csv,Speaker 64,WR_DS_64,DS,Known fictional fixture,Synthetic whole-room fixture,2,37
+2,3,Day2_Table3_clip2.csv,Speaker 65,WR_HS_65,HS,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,3,Day2_Table3_clip2.csv,Speaker 66,WR_Teacher_66,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,33
+2,3,Day2_Table3_clip2.csv,Speaker 67,WR_DS_67,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,3,Day2_Table3_clip2.csv,Speaker 68,WR_HS_68,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+2,3,Day2_Table3_clip2.csv,Speaker 69,WR_Teacher_69,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,18
+2,3,Day2_Table3_clip2.csv,Speaker 70,WR_HS_70,HS,Known fictional fixture,Synthetic presentation fixture,2,34
+2,3,Day2_Table3_clip2.csv,Speaker 71,WR_HS_71,HS,Known fictional fixture,Synthetic presentation fixture,1,15
+2,3,Day2_Table3_clip2.csv,Speaker 72,WR_HS_72,HS,Known fictional fixture,Synthetic presentation fixture,2,29
+2,3,Day2_Table3_clip2.csv,Speaker 73,WR_HS_73,HS,Known fictional fixture,Synthetic presentation fixture,1,16
+2,4,Day2_Table4_clip1.csv,Speaker 1,T4_Teacher-4,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,4,43
+2,4,Day2_Table4_clip1.csv,Speaker 2,T4_HS-10,HS,Known fictional fixture,Synthetic fixture speaker assignment,7,94
+2,4,Day2_Table4_clip1.csv,Speaker 3,T4_MD-4,MD,Known fictional fixture,Synthetic fixture speaker assignment,6,79
+2,4,Day2_Table4_clip1.csv,Speaker 4,T4_DS-4,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,62
+2,4,Day2_Table4_clip1.csv,Speaker 5,T4_HS-11,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,48
+2,4,Day2_Table4_clip1.csv,Speaker 51,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,6,81
+2,4,Day2_Table4_clip1.csv,Speaker 52,WR_DS_52,DS,Known fictional fixture,Synthetic whole-room fixture,2,30
+2,4,Day2_Table4_clip1.csv,Speaker 53,WR_HS_53,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,4,Day2_Table4_clip1.csv,Speaker 54,WR_Teacher_54,Teacher,Known fictional fixture,Synthetic whole-room fixture,3,44
+2,4,Day2_Table4_clip1.csv,Speaker 55,WR_DS_55,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,4,Day2_Table4_clip1.csv,Speaker 56,WR_HS_56,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,4,Day2_Table4_clip1.csv,Speaker 57,WR_Teacher_57,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,28
+2,4,Day2_Table4_clip1.csv,Speaker 58,WR_DS_58,DS,Known fictional fixture,Synthetic whole-room fixture,1,22
+2,4,Day2_Table4_clip1.csv,Speaker 59,WR_HS_59,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,4,Day2_Table4_clip1.csv,Speaker 6,T4_HS-12,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,36
+2,4,Day2_Table4_clip1.csv,Speaker 60,WR_Teacher_60,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,4,Day2_Table4_clip1.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,4,Day2_Table4_clip1.csv,Speaker 7,T4_Lead-1,Lead,Known fictional fixture,Synthetic fixture speaker assignment,3,44
+2,4,Day2_Table4_clip2.csv,Speaker 1,T4_Teacher-4,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,1,9
+2,4,Day2_Table4_clip2.csv,Speaker 2,T4_HS-10,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,16
+2,4,Day2_Table4_clip2.csv,Speaker 3,T4_MD-4,MD,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+2,4,Day2_Table4_clip2.csv,Speaker 6,T4_HS-12,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,12
+2,4,Day2_Table4_clip2.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,7,52
+2,4,Day2_Table4_clip2.csv,Speaker 62,WR_HS_62,HS,Known fictional fixture,Synthetic whole-room fixture,2,40
+2,4,Day2_Table4_clip2.csv,Speaker 63,WR_Teacher_63,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,4,Day2_Table4_clip2.csv,Speaker 64,WR_DS_64,DS,Known fictional fixture,Synthetic whole-room fixture,2,37
+2,4,Day2_Table4_clip2.csv,Speaker 65,WR_HS_65,HS,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,4,Day2_Table4_clip2.csv,Speaker 66,WR_Teacher_66,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,33
+2,4,Day2_Table4_clip2.csv,Speaker 67,WR_DS_67,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,4,Day2_Table4_clip2.csv,Speaker 68,WR_HS_68,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+2,4,Day2_Table4_clip2.csv,Speaker 69,WR_Teacher_69,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,18
+2,4,Day2_Table4_clip2.csv,Speaker 70,WR_HS_70,HS,Known fictional fixture,Synthetic presentation fixture,2,34
+2,4,Day2_Table4_clip2.csv,Speaker 71,WR_HS_71,HS,Known fictional fixture,Synthetic presentation fixture,1,15
+2,4,Day2_Table4_clip2.csv,Speaker 72,WR_HS_72,HS,Known fictional fixture,Synthetic presentation fixture,2,29
+2,4,Day2_Table4_clip2.csv,Speaker 73,WR_HS_73,HS,Known fictional fixture,Synthetic presentation fixture,1,16
+2,5,Day2_Table5_clip1.csv,Speaker 1,T5_Teacher-5,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,2,20
+2,5,Day2_Table5_clip1.csv,Speaker 2,T5_HS-13,HS,Known fictional fixture,Synthetic fixture speaker assignment,7,102
+2,5,Day2_Table5_clip1.csv,Speaker 3,T5_MD-5,MD,Known fictional fixture,Synthetic fixture speaker assignment,7,87
+2,5,Day2_Table5_clip1.csv,Speaker 4,T5_DS-5,DS,Known fictional fixture,Synthetic fixture speaker assignment,5,52
+2,5,Day2_Table5_clip1.csv,Speaker 5,T5_HS-14,HS,Known fictional fixture,Synthetic fixture speaker assignment,5,54
+2,5,Day2_Table5_clip1.csv,Speaker 51,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,6,81
+2,5,Day2_Table5_clip1.csv,Speaker 52,WR_DS_52,DS,Known fictional fixture,Synthetic whole-room fixture,2,30
+2,5,Day2_Table5_clip1.csv,Speaker 53,WR_HS_53,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,5,Day2_Table5_clip1.csv,Speaker 54,WR_Teacher_54,Teacher,Known fictional fixture,Synthetic whole-room fixture,3,44
+2,5,Day2_Table5_clip1.csv,Speaker 55,WR_DS_55,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,5,Day2_Table5_clip1.csv,Speaker 56,WR_HS_56,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,5,Day2_Table5_clip1.csv,Speaker 57,WR_Teacher_57,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,28
+2,5,Day2_Table5_clip1.csv,Speaker 58,WR_DS_58,DS,Known fictional fixture,Synthetic whole-room fixture,1,22
+2,5,Day2_Table5_clip1.csv,Speaker 59,WR_HS_59,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,5,Day2_Table5_clip1.csv,Speaker 6,T5_HS-15,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,35
+2,5,Day2_Table5_clip1.csv,Speaker 60,WR_Teacher_60,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,5,Day2_Table5_clip1.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,5,Day2_Table5_clip2.csv,Speaker 1,T5_Teacher-5,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,1,9
+2,5,Day2_Table5_clip2.csv,Speaker 2,T5_HS-13,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,16
+2,5,Day2_Table5_clip2.csv,Speaker 3,T5_MD-5,MD,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+2,5,Day2_Table5_clip2.csv,Speaker 6,T5_HS-15,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,12
+2,5,Day2_Table5_clip2.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,7,52
+2,5,Day2_Table5_clip2.csv,Speaker 62,WR_HS_62,HS,Known fictional fixture,Synthetic whole-room fixture,2,40
+2,5,Day2_Table5_clip2.csv,Speaker 63,WR_Teacher_63,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,5,Day2_Table5_clip2.csv,Speaker 64,WR_DS_64,DS,Known fictional fixture,Synthetic whole-room fixture,2,37
+2,5,Day2_Table5_clip2.csv,Speaker 65,WR_HS_65,HS,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,5,Day2_Table5_clip2.csv,Speaker 66,WR_Teacher_66,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,33
+2,5,Day2_Table5_clip2.csv,Speaker 67,WR_DS_67,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,5,Day2_Table5_clip2.csv,Speaker 68,WR_HS_68,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+2,5,Day2_Table5_clip2.csv,Speaker 69,WR_Teacher_69,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,18
+2,5,Day2_Table5_clip2.csv,Speaker 70,WR_HS_70,HS,Known fictional fixture,Synthetic presentation fixture,2,34
+2,5,Day2_Table5_clip2.csv,Speaker 71,WR_HS_71,HS,Known fictional fixture,Synthetic presentation fixture,1,15
+2,5,Day2_Table5_clip2.csv,Speaker 72,WR_HS_72,HS,Known fictional fixture,Synthetic presentation fixture,2,29
+2,5,Day2_Table5_clip2.csv,Speaker 73,WR_HS_73,HS,Known fictional fixture,Synthetic presentation fixture,1,16
+2,6,Day2_Table6_clip1.csv,Speaker 1,T6_Teacher-6,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,5,46
+2,6,Day2_Table6_clip1.csv,Speaker 2,T6_HS-16,HS,Known fictional fixture,Synthetic fixture speaker assignment,7,94
+2,6,Day2_Table6_clip1.csv,Speaker 3,T6_MD-6,MD,Known fictional fixture,Synthetic fixture speaker assignment,4,52
+2,6,Day2_Table6_clip1.csv,Speaker 4,T6_DS-6,DS,Known fictional fixture,Synthetic fixture speaker assignment,6,83
+2,6,Day2_Table6_clip1.csv,Speaker 5,T6_HS-17,HS,Known fictional fixture,Synthetic fixture speaker assignment,4,43
+2,6,Day2_Table6_clip1.csv,Speaker 51,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,6,81
+2,6,Day2_Table6_clip1.csv,Speaker 52,WR_DS_52,DS,Known fictional fixture,Synthetic whole-room fixture,2,30
+2,6,Day2_Table6_clip1.csv,Speaker 53,WR_HS_53,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,6,Day2_Table6_clip1.csv,Speaker 54,WR_Teacher_54,Teacher,Known fictional fixture,Synthetic whole-room fixture,3,44
+2,6,Day2_Table6_clip1.csv,Speaker 55,WR_DS_55,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,6,Day2_Table6_clip1.csv,Speaker 56,WR_HS_56,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,6,Day2_Table6_clip1.csv,Speaker 57,WR_Teacher_57,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,28
+2,6,Day2_Table6_clip1.csv,Speaker 58,WR_DS_58,DS,Known fictional fixture,Synthetic whole-room fixture,1,22
+2,6,Day2_Table6_clip1.csv,Speaker 59,WR_HS_59,HS,Known fictional fixture,Synthetic whole-room fixture,1,19
+2,6,Day2_Table6_clip1.csv,Speaker 6,T6_HS-18,HS,Known fictional fixture,Synthetic fixture speaker assignment,3,32
+2,6,Day2_Table6_clip1.csv,Speaker 60,WR_Teacher_60,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,6,Day2_Table6_clip1.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,1,15
+2,6,Day2_Table6_clip2.csv,Speaker 1,T6_Teacher-6,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,1,9
+2,6,Day2_Table6_clip2.csv,Speaker 2,T6_HS-16,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,16
+2,6,Day2_Table6_clip2.csv,Speaker 3,T6_MD-6,MD,Known fictional fixture,Synthetic fixture speaker assignment,1,11
+2,6,Day2_Table6_clip2.csv,Speaker 6,T6_HS-18,HS,Known fictional fixture,Synthetic fixture speaker assignment,1,12
+2,6,Day2_Table6_clip2.csv,Speaker 61,Lead-2,Lead,Known fictional fixture,Synthetic whole-room fixture,7,52
+2,6,Day2_Table6_clip2.csv,Speaker 62,WR_HS_62,HS,Known fictional fixture,Synthetic whole-room fixture,2,40
+2,6,Day2_Table6_clip2.csv,Speaker 63,WR_Teacher_63,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,6,Day2_Table6_clip2.csv,Speaker 64,WR_DS_64,DS,Known fictional fixture,Synthetic whole-room fixture,2,37
+2,6,Day2_Table6_clip2.csv,Speaker 65,WR_HS_65,HS,Known fictional fixture,Synthetic whole-room fixture,1,17
+2,6,Day2_Table6_clip2.csv,Speaker 66,WR_Teacher_66,Teacher,Known fictional fixture,Synthetic whole-room fixture,2,33
+2,6,Day2_Table6_clip2.csv,Speaker 67,WR_DS_67,DS,Known fictional fixture,Synthetic whole-room fixture,1,14
+2,6,Day2_Table6_clip2.csv,Speaker 68,WR_HS_68,HS,Known fictional fixture,Synthetic whole-room fixture,2,35
+2,6,Day2_Table6_clip2.csv,Speaker 69,WR_Teacher_69,Teacher,Known fictional fixture,Synthetic whole-room fixture,1,18
+2,6,Day2_Table6_clip2.csv,Speaker 70,WR_HS_70,HS,Known fictional fixture,Synthetic presentation fixture,2,34
+2,6,Day2_Table6_clip2.csv,Speaker 71,WR_HS_71,HS,Known fictional fixture,Synthetic presentation fixture,1,15
+2,6,Day2_Table6_clip2.csv,Speaker 72,WR_HS_72,HS,Known fictional fixture,Synthetic presentation fixture,2,29
+2,6,Day2_Table6_clip2.csv,Speaker 73,WR_HS_73,HS,Known fictional fixture,Synthetic presentation fixture,1,16
+1,1,Day1_Table1_clip2.csv,Speaker 7,T1_Lead-1,Lead,Known fictional fixture,Synthetic fixture speaker assignment,1,8
+1,2,Day1_Table2_clip2.csv,Speaker 7,T2_Lead-1,Lead,Known fictional fixture,Synthetic fixture speaker assignment,1,10
+1,2,Day1_Table2_clip2.csv,Speaker 1,T2_Teacher-2,Teacher,Known fictional fixture,Synthetic fixture speaker assignment,1,24

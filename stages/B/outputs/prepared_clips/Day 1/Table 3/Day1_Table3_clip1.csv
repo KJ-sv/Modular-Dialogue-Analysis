@@ -1,0 +1,34 @@
+utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D1T3_COPY_W1_ANN001,REC_D1_T3,1,3,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm <Lead-1>, your Day 1 lead. We'll start with table conversations."
+D1T3_COPY_W1_ANN002,REC_D1_T3,1,3,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+D1T3_COPY_W1_ANN003,REC_D1_T3,1,3,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+D1T3U001,REC_D1_T3,1,3,Exploration and Evidence Evaluation,309.90,315.88,Speaker 1,"Hello, I am <Teacher-3>, the teacher at this table. Welcome <HS-7>, <HS-8>, and <HS-9>."
+D1T3U002,REC_D1_T3,1,3,Exploration and Evidence Evaluation,317.63,322.13,Speaker 2,"I am <HS-7>, and I want to understand the evidence."
+D1T3U003,REC_D1_T3,1,3,Exploration and Evidence Evaluation,324.43,329.30,Speaker 5,My name is <HS-8>; I will keep track of our questions.
+D1T3U004,REC_D1_T3,1,3,Exploration and Evidence Evaluation,330.50,334.63,Speaker 6,"I am <HS-9>, and I can document the decisions."
+D1T3U005,REC_D1_T3,1,3,Exploration and Evidence Evaluation,336.38,342.36,Speaker 3,"I am <MD-3>, the physician mentor. We can discuss implications without giving medical advice."
+D1T3U006,REC_D1_T3,1,3,Exploration and Evidence Evaluation,344.66,351.75,Speaker 4,"I am <DS-3>, the data scientist. I will focus on what the evidence can and cannot show."
+D1T3U007,REC_D1_T3,1,3,Exploration and Evidence Evaluation,542.95,548.56,Speaker 1,We are studying an image classifier trained on examples of a skin condition.
+D1T3U008,REC_D1_T3,1,3,Exploration and Evidence Evaluation,550.31,554.81,Speaker 2,It does well on some photographs and worse on others.
+D1T3U009,REC_D1_T3,1,3,Exploration and Evidence Evaluation,557.11,563.09,Speaker 3,"Before deciding what that means, ask which skin tones and lighting conditions are present."
+D1T3U010,REC_D1_T3,1,3,Exploration and Evidence Evaluation,564.29,569.16,Speaker 5,Some categories have many examples and some have only a few.
+D1T3U011,REC_D1_T3,1,3,Exploration and Evidence Evaluation,570.91,575.41,Speaker 4,Class imbalance can change the apparent performance of the classifier.
+D1T3U012,REC_D1_T3,1,3,Exploration and Evidence Evaluation,577.71,582.95,Speaker 6,Then the overall accuracy could hide a problem for the smaller group.
+D1T3U013,REC_D1_T3,1,3,Exploration and Evidence Evaluation,584.15,587.35,Speaker 1,Which display would make that visible?
+D1T3U014,REC_D1_T3,1,3,Exploration and Evidence Evaluation,589.10,594.71,Speaker 2,"A table of predictions by subgroup, with sample sizes next to each result."
+D1T3U015,REC_D1_T3,1,3,Exploration and Evidence Evaluation,597.01,601.14,Speaker 4,That is more informative than a single accuracy percentage.
+D1T3U016,REC_D1_T3,1,3,Exploration and Evidence Evaluation,602.34,606.84,Speaker 3,But do not infer clinical effectiveness from this classroom model.
+D1T3U017,REC_D1_T3,1,3,Exploration and Evidence Evaluation,608.59,612.72,Speaker 5,Could background color be a shortcut the model learned?
+D1T3U018,REC_D1_T3,1,3,Exploration and Evidence Evaluation,615.02,620.26,Speaker 4,Yes. A model can exploit patterns that are unrelated to the condition.
+D1T3U019,REC_D1_T3,1,3,Exploration and Evidence Evaluation,621.46,627.44,Speaker 6,I want to retake pictures using a plain background to see whether outputs shift.
+D1T3U020,REC_D1_T3,1,3,Exploration and Evidence Evaluation,629.19,633.69,Speaker 1,What could that test and what would it not prove?
+D1T3U021,REC_D1_T3,1,3,Exploration and Evidence Evaluation,635.99,641.97,Speaker 2,"It might reveal sensitivity to the background, not prove the model understands the image."
+D1T3U022,REC_D1_T3,1,3,Exploration and Evidence Evaluation,643.17,646.93,Speaker 3,A healthcare application would require independent clinical validation.
+D1T3U023,REC_D1_T3,1,3,Exploration and Evidence Evaluation,648.68,654.29,Speaker 5,Our poster should say the dataset design influences what the system can learn.
+D1T3_SYNNAME1,REC_D1_T3,1,3,Exploration and Evidence Evaluation,850.00,858.00,Speaker 1,"Before we continue, could <HS-9> check whether the example dataset is complete?"
+D1T3_SYNTECH1,REC_D1_T3,1,3,Exploration and Evidence Evaluation,910.00,919.00,Speaker 6,Our log shows coLab instead of the notebook name.
+D1T3_SYNALLOW,REC_D1_T3,1,3,Exploration and Evidence Evaluation,980.00,989.00,Speaker 4,"This was a nice comparison: Paris was only a fictional example location, not a participant detail."
+FX-03-U01,REC_D1_T3,1,3,Exploration and Evidence Evaluation,1463.00,1472.00,Speaker 1,Tell me where your group landed so far.
+FX-03-U02,REC_D1_T3,1,3,Exploration and Evidence Evaluation,1480.00,1489.00,Speaker 2,We compared the AI diagnosis with the clinician notes because its recommendation differed for this patient. We should verify the record before relying on AI advice for treatment.
+FX-03-U03,REC_D1_T3,1,3,Exploration and Evidence Evaluation,1497.00,1506.00,Speaker 3,The diagnosis difference matters because missing symptoms can reverse the AI recommendation. We could compare the patient record with the prediction and require clinical review.
+FX-03-U04,REC_D1_T3,1,3,Exploration and Evidence Evaluation,1514.00,1523.00,Speaker 2,We decided to combine the diagnosis comparison with a revised test plan and clinician review before using that AI recommendation for treatment.

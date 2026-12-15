@@ -1,0 +1,28 @@
+{
+  "controls": {
+    "allow_list_count": 11,
+    "correction_families_exercised": 15,
+    "mode": "exact-demo",
+    "names_replaced": 316,
+    "note": "Presidio not used: only the listed names, corrections and allow-list terms are applied (no general entity detection)",
+    "rows": 924,
+    "scope": "synthetic exact-expression demonstration only; not general entity recognition",
+    "transcripts": 24
+  },
+  "deidentification_engine": "exact-demo",
+  "duplicate_decisions": "fictional review decisions supplied in stages/B/inputs/WHOLE_ROOM_DUPLICATE_GOLD.csv",
+  "merged_rows": 924,
+  "removed_duplicates": 400,
+  "retained_utterances": 524,
+  "role_counts": {
+    "DS": 92,
+    "HS": 241,
+    "Lead": 31,
+    "MD": 77,
+    "Teacher": 83
+  },
+  "synthetic_review": {
+    "accept": 80,
+    "reject": 29
+  }
+}

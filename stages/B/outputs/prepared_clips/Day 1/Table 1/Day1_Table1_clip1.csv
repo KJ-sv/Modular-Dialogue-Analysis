@@ -1,0 +1,39 @@
+utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D1T1_COPY_W1_ANN001,REC_D1_T1,1,1,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm <Lead-1>, your Day 1 lead. We'll start with table conversations."
+D1T1_COPY_W1_ANN002,REC_D1_T1,1,1,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+D1T1_COPY_W1_ANN003,REC_D1_T1,1,1,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+D1T1U001,REC_D1_T1,1,1,Exploration and Evidence Evaluation,307.30,313.28,Speaker 1,"Hello, I am <Teacher-1>, the teacher at this table. Welcome <HS-1>, <HS-2>, and <HS-3>."
+D1T1U002,REC_D1_T1,1,1,Exploration and Evidence Evaluation,315.03,319.53,Speaker 2,"I am <HS-1>, and I want to understand the evidence."
+D1T1U003,REC_D1_T1,1,1,Exploration and Evidence Evaluation,321.83,326.70,Speaker 5,My name is <HS-2>; I will keep track of our questions.
+D1T1U004,REC_D1_T1,1,1,Exploration and Evidence Evaluation,327.90,332.03,Speaker 6,"I am <HS-3>, and I can document the decisions."
+D1T1U005,REC_D1_T1,1,1,Exploration and Evidence Evaluation,333.78,339.76,Speaker 3,"I am <MD-1>, the physician mentor. We can discuss implications without giving medical advice."
+D1T1U006,REC_D1_T1,1,1,Exploration and Evidence Evaluation,342.06,349.15,Speaker 4,"I am <DS-1>, the data scientist. I will focus on what the evidence can and cannot show."
+D1T1U007,REC_D1_T1,1,1,Exploration and Evidence Evaluation,350.35,357.44,Speaker 7,"I am <Lead-1>, one of the event leads. I am visiting this group to hear its questions."
+D1T1U008,REC_D1_T1,1,1,Exploration and Evidence Evaluation,549.19,555.17,Speaker 1,We will compare two pulse oximeter readings and ask what could explain a difference.
+D1T1U009,REC_D1_T1,1,1,Exploration and Evidence Evaluation,557.47,566.04,Speaker 2,One reading says ninety six percent and the other says ninety two percent. I do not know which one to trust.
+D1T1U010,REC_D1_T1,1,1,Exploration and Evidence Evaluation,567.24,572.48,Speaker 3,"The number is a measurement with uncertainty, not a diagnosis by itself."
+D1T1U011,REC_D1_T1,1,1,Exploration and Evidence Evaluation,574.23,579.10,Speaker 5,Could motion or the way the sensor fits change the measurement?
+D1T1U012,REC_D1_T1,1,1,Exploration and Evidence Evaluation,581.40,587.38,Speaker 4,Yes. We should record those conditions instead of treating every number as equally reliable.
+D1T1U013,REC_D1_T1,1,1,Exploration and Evidence Evaluation,588.58,593.82,Speaker 6,Then comparing only the average would hide the reasons for those differences.
+D1T1U014,REC_D1_T1,1,1,Exploration and Evidence Evaluation,595.57,600.07,Speaker 1,What other question should we ask before using the result?
+D1T1U015,REC_D1_T1,1,1,Exploration and Evidence Evaluation,602.37,607.24,Speaker 2,Whether the device was tested across different skin tones and ages.
+D1T1U016,REC_D1_T1,1,1,Exploration and Evidence Evaluation,608.44,612.94,Speaker 3,That matters because a misleading reading could affect clinical decisions.
+D1T1U017,REC_D1_T1,1,1,Exploration and Evidence Evaluation,614.69,621.78,Speaker 5,"I want to test the sensor again after sitting still, but not claim that repetition proves accuracy."
+D1T1U018,REC_D1_T1,1,1,Exploration and Evidence Evaluation,624.08,628.58,Speaker 4,A repeat measurement tests consistency. Accuracy needs a trustworthy reference.
+D1T1U019,REC_D1_T1,1,1,Exploration and Evidence Evaluation,629.78,633.17,Speaker 6,Our graph should separate repeatability from accuracy.
+D1T1U020,REC_D1_T1,1,1,Exploration and Evidence Evaluation,634.92,639.05,Speaker 1,Who will decide what evidence goes into that graph?
+D1T1U021,REC_D1_T1,1,1,Exploration and Evidence Evaluation,641.35,646.59,Speaker 5,"We should each describe one possible source of uncertainty, then compare them."
+D1T1U022,REC_D1_T1,1,1,Exploration and Evidence Evaluation,647.79,653.40,Speaker 3,We can also state when the safest response is to seek professional assessment.
+D1T1U023,REC_D1_T1,1,1,Exploration and Evidence Evaluation,655.15,661.87,Speaker 2,I will add a note that the reading alone should not decide what a person does.
+D1T1U024,REC_D1_T1,1,1,Exploration and Evidence Evaluation,664.17,670.15,Speaker 4,That changes our conclusion from a device ranking to a discussion of evidence quality.
+D1T1U025,REC_D1_T1,1,1,Exploration and Evidence Evaluation,671.35,676.22,Speaker 6,And we should explain whose measurements are represented in the data.
+D1T1_SYNNAME1,REC_D1_T1,1,1,Exploration and Evidence Evaluation,850.00,858.00,Speaker 1,"Before we continue, could <HS-1> check whether the example dataset is complete?"
+D1T1_SYNNAME2,REC_D1_T1,1,1,Exploration and Evidence Evaluation,863.00,871.00,Speaker 1,"Before we continue, could <HS-2> check whether the example dataset is complete?"
+D1T1_SYNTECH1,REC_D1_T1,1,1,Exploration and Evidence Evaluation,910.00,919.00,Speaker 6,Our fictional transcript includes a technology-name transcription error for us to correct.
+D1T1_SYNTECH2,REC_D1_T1,1,1,Exploration and Evidence Evaluation,923.00,932.00,Speaker 6,"For the demo, doctronics is a deliberately wrong transcription of a technology name."
+D1T1_SYNALLOW,REC_D1_T1,1,1,Exploration and Evidence Evaluation,980.00,989.00,Speaker 4,"We used ChatGPT, Claude, and copilot to compare what each answer left uncertain."
+FX-01-U01,REC_D1_T1,1,1,Exploration and Evidence Evaluation,1403.00,1412.00,Speaker 1,Who wants to share what your group worked on?
+FX-01-U02,REC_D1_T1,1,1,Exploration and Evidence Evaluation,1420.00,1429.00,Speaker 2,We compared the AI model predictions by age because older patients were excluded from training data. The false negatives were higher for older patients.
+FX-01-U03,REC_D1_T1,1,1,Exploration and Evidence Evaluation,1437.00,1446.00,Speaker 4,Those older patients could be missed because the model learned mostly from younger cases. We could compare false-negative rates by age and test the prediction threshold.
+FX-01-U04,REC_D1_T1,1,1,Exploration and Evidence Evaluation,1454.00,1463.00,Speaker 2,We decided to combine the false-negative comparison with a revised test plan and require clinician review of uncertain AI predictions before using them for treatment.
+FX-01-U05,REC_D1_T1,1,1,Exploration and Evidence Evaluation,1471.00,1480.00,Speaker 3,"Our revised test plan includes the clinician review, and we will explain why age differences matter for patient safety."

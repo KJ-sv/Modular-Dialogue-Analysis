@@ -1,0 +1,53 @@
+utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D2T4_COPY_W2_ANN001,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,42.00,51.00,Speaker 51,"Welcome back. I'm <Lead-2>, your Day 2 lead. Please revisit your evidence and prepare a poster."
+D2T4_COPY_W2_ANN002,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,59.00,68.00,Speaker 51,Today we will compare team interpretations across tables and close with six poster presentations.
+D2T4_COPY_W2_ANN003,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,75.00,84.00,Speaker 51,"A well-supported limitation is a research finding, not a failure. Keep the questions that remain open."
+D2T4U001,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,311.20,316.44,Speaker 1,Welcome back to Table 4. We are revisiting our resource allocation questions.
+D2T4U002,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,318.19,322.32,Speaker 2,I am <HS-10>; I checked our notes from yesterday.
+D2T4U003,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,324.62,328.75,Speaker 5,"I am <HS-11>, and I have the poster draft."
+D2T4U004,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,329.95,334.82,Speaker 6,I am <HS-12>; I brought the questions we could not answer.
+D2T4U005,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,336.57,342.18,Speaker 3,I am <MD-4>; let us check whether the clinical implications are stated carefully.
+D2T4U006,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,344.48,349.35,Speaker 4,I am <DS-4>; I can review the evidence and figure labels.
+D2T4U007,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,350.55,358.38,Speaker 7,"I am <Lead-2>, one of the event leads. I am checking how the design proposals are distinguished from results."
+D2T4U008,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,550.13,554.26,Speaker 1,What changed after we revised the fictional priority rule?
+D2T4U009,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,556.56,562.17,Speaker 2,We removed a variable that looked like a shortcut for access to care.
+D2T4U010,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,563.37,569.35,Speaker 3,"That may address one concern, but we should ask what new errors it creates."
+D2T4U011,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,571.10,576.71,Speaker 4,Let us compare the before and after rankings for the same fictional cases.
+D2T4U012,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,579.01,584.99,Speaker 5,Three cases shifted position. We should explain why rather than calling it a win.
+D2T4U013,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,586.19,590.32,Speaker 6,A community might value transparency or consistent treatment differently.
+D2T4U014,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,592.07,597.68,Speaker 7,Which parts of this decision could people affected by the system actually challenge?
+D2T4U015,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,599.98,605.59,Speaker 2,They could contest missing data and ask for a review of the priorities.
+D2T4U016,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,606.79,611.29,Speaker 3,And clinicians would need a way to explain exceptional circumstances.
+D2T4U017,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,613.04,618.65,Speaker 4,I would add an audit log that shows which variable changed the score.
+D2T4U018,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,620.95,626.93,Speaker 5,"That is useful, but a log alone does not let someone appeal the decision."
+D2T4U019,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,628.13,633.37,Speaker 1,Can your design specify both transparency and a route for human review?
+D2T4U020,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,635.12,641.84,Speaker 6,"Yes. We will draw a review step after the automated suggestion, not after a final decision."
+D2T4U021,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,644.14,649.38,Speaker 7,How will the poster distinguish a proposed safeguard from something you tested?
+D2T4U022,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,650.58,657.30,Speaker 2,We can label it design proposal and keep the observed rank shifts in a separate panel.
+D2T4U023,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,659.05,662.81,Speaker 3,That separation makes the evidence and recommendation clearer.
+D2T4U024,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,665.11,670.72,Speaker 4,Agreed. It also keeps our model outputs from being mistaken for policy evidence.
+FX-10-U01,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,2333.00,2342.00,Speaker 1,What is the main message on your poster so far?
+FX-10-U02,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,2350.00,2359.00,Speaker 2,Insurance should not automatically deny care based on an AI recommendation because a biased prediction could exclude patients from underrepresented neighborhoods.
+FX-10-U03,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,2367.00,2376.00,Speaker 3,"Insurance denial decisions need an appeal process because underrepresented patients might otherwise lose access to care, so hospital staff should review disputed cases."
+FX-10-U04,REC_D2_T4,2,4,Poster Synthesis and Mentor Review,2384.00,2393.00,Speaker 2,That shows an equity consequence beyond model accuracy.
+D2T4_COPY_W2_D2-A2_U001,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7205.00,7213.20,Speaker 51,I am <Lead-2>. We will hear one question from each table before finalizing the posters.
+D2T4_COPY_W2_D2-A2_U002,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7219.00,7227.20,Speaker 52,I am <HS-2> from Table 1. We separated measurement consistency from accuracy; how can we show both limits clearly?
+D2T4_COPY_W2_D2-A2_U003,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7233.00,7241.20,Speaker 53,I am <DS-2> from Table 2. A short legend could show what was observed and what was not measured.
+D2T4_COPY_W2_D2-A2_U004,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7247.00,7255.20,Speaker 54,I am <HS-5> from Table 2. Our chatbot summary seemed complete until we checked a missing exclusion criterion.
+D2T4_COPY_W2_D2-A2_U005,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7261.00,7269.20,Speaker 55,I am <MD-3> from Table 3. How did that missing criterion affect the conclusion?
+D2T4_COPY_W2_D2-A2_U006,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7275.00,7283.20,Speaker 54,"It narrowed the population for which the claim could apply, so we rewrote the recommendation."
+D2T4_COPY_W2_D2-A2_U007,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7289.00,7297.20,Speaker 56,"I am <HS-9> from Table 3. Our image examples looked accurate, but the selection of examples was too limited."
+D2T4_COPY_W2_D2-A2_U008,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7303.00,7311.20,Speaker 57,I am <HS-11> from Table 4. We had the same problem with which patient needs were represented.
+D2T4_COPY_W2_D2-A2_U009,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7317.00,7325.20,Speaker 58,"I am <MD-5>, the physician at Table 5. Can those limits be stated in the main conclusion rather than only a footnote?"
+D2T4_COPY_W2_D2-A2_U010,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7331.00,7339.20,Speaker 57,Yes. We decided to make the limitation part of the headline.
+D2T4_COPY_W2_D2-A2_U011,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7345.00,7353.20,Speaker 59,I am <HS-14> from Table 5. We want readers to distinguish a useful summary from a verified clinical fact.
+D2T4_COPY_W2_D2-A2_U012,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7359.00,7367.20,Speaker 60,I am <DS-6> from Table 6. We can label verified sources separately from generated wording.
+D2T4_COPY_W2_D2-A2_U013,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7373.00,7381.20,Speaker 61,I am <HS-18> from Table 6. Our graphs should also explain which observations were excluded.
+D2T4_COPY_W2_D2-A2_U014,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7387.00,7395.20,Speaker 51,Do any of these suggestions change another table’s decision?
+D2T4_COPY_W2_D2-A2_U015,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7401.00,7409.20,Speaker 52,Yes. I will add a limitation headline like Table 4 proposed.
+D2T4_COPY_W2_D2-A2_U016,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7415.00,7423.20,Speaker 54,And I will add a source column like Table 6 described.
+D2T4_D2-A2_SIDE01,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7420.00,7428.00,Speaker 2,A different table questioned the group average. Our draft also needs a subgroup view.
+D2T4_COPY_W2_D2-A2_U017,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7429.00,7437.20,Speaker 51,Those are concrete revisions. Please record the reasons beside the changes.
+D2T4_D2-A2_SIDE02,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7432.00,7440.00,Speaker 3,What should we revise rather than merely add to the notes?
+D2T4_D2-A2_SIDE03,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7444.00,7452.00,Speaker 5,We should revise our conclusion to say the evidence is incomplete.
+D2T4_D2-A2_SIDE04,REC_D2_T4,2,4,Cross-Table Evidence Exchange,7456.00,7464.00,Speaker 4,I agree. The plot should show both sample size and missing values.

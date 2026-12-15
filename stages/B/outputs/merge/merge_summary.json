@@ -1,0 +1,23 @@
+{
+  "input_dir": "stages/B/outputs/prepared_clips",
+  "config_dir": "stages/B/inputs/merge_config",
+  "output_dir": "stages/B/outputs/merge",
+  "inventory_sources": 24,
+  "sources_found": 24,
+  "sources_missing": 0,
+  "expected_source_rows": 924,
+  "canonical_rows_written": 924,
+  "row_count_mismatch_sources": 0,
+  "activity_unmapped_rows": 0,
+  "speaker_unmapped_rows": 0,
+  "merged_documents_written": 0,
+  "deduplication_performed": false,
+  "config_validation": {
+    "inventory_sources": 24,
+    "boundary_segments": 48,
+    "speaker_mappings": 347,
+    "issues": [],
+    "error_count": 0,
+    "warning_count": 0
+  }
+}

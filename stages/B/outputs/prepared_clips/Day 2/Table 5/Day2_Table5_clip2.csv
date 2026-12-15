@@ -1,0 +1,30 @@
+utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D2T5_COPY_W2_D2-A3_U001,REC_D2_T5,2,5,End-of-Event Poster Presentations,18005.00,18013.20,Speaker 61,"I am <Lead-2>. Welcome to the end-of-event poster presentations. Each table will present one claim, one limitation, and one question."
+D2T5_COPY_W2_D2-A3_U002,REC_D2_T5,2,5,End-of-Event Poster Presentations,18019.00,18027.20,Speaker 62,I am <HS-1> presenting Table 1. We compared sample pulse oximeter readings but cannot infer clinical accuracy from a few demonstrations.
+D2T5_COPY_W2_D2-A3_U003,REC_D2_T5,2,5,End-of-Event Poster Presentations,18033.00,18041.20,Speaker 63,"I am <MD-1>, the physician on Table 1. How will readers know what would require professional evaluation?"
+D2T5_COPY_W2_D2-A3_U004,REC_D2_T5,2,5,End-of-Event Poster Presentations,18047.00,18055.20,Speaker 62,We added a prominent note that an unexpected reading should be checked in context and is not a diagnosis.
+D2T5_COPY_W2_D2-A3_U005,REC_D2_T5,2,5,End-of-Event Poster Presentations,18061.00,18069.20,Speaker 61,"Thank you. Table 2, please."
+D2T5_COPY_W2_D2-A3_U006,REC_D2_T5,2,5,End-of-Event Poster Presentations,18075.00,18083.20,Speaker 64,I am <HS-5> from Table 2. Our poster explains why we revised a chatbot summary after checking its sources.
+D2T5_COPY_W2_D2-A3_U007,REC_D2_T5,2,5,End-of-Event Poster Presentations,18089.00,18097.20,Speaker 65,"I am <DS-2>, a data scientist from Table 2. Which piece of evidence most changed your conclusion?"
+D2T5_COPY_W2_D2-A3_U008,REC_D2_T5,2,5,End-of-Event Poster Presentations,18103.00,18111.20,Speaker 64,An exclusion criterion. We changed our title so it did not claim that the result applied to everyone.
+D2T5_COPY_W2_D2-A3_U009,REC_D2_T5,2,5,End-of-Event Poster Presentations,18117.00,18125.20,Speaker 61,"Table 3, your presentation."
+D2T5_COPY_W2_D2-A3_U010,REC_D2_T5,2,5,End-of-Event Poster Presentations,18131.00,18139.20,Speaker 66,"I am <HS-9> from Table 3. Our image classifier performed well on a few examples, but we cannot generalize from them."
+D2T5_COPY_W2_D2-A3_U011,REC_D2_T5,2,5,End-of-Event Poster Presentations,18145.00,18153.20,Speaker 67,"I am <DS-3>, data scientist at Table 3. What test would strengthen your claim?"
+D2T5_COPY_W2_D2-A3_U012,REC_D2_T5,2,5,End-of-Event Poster Presentations,18159.00,18167.20,Speaker 66,"We would need a larger, diverse held-out sample with labels checked independently."
+D2T5_COPY_W2_D2-A3_U013,REC_D2_T5,2,5,End-of-Event Poster Presentations,18173.00,18181.20,Speaker 61,Now Table 4.
+D2T5_COPY_W2_D2-A3_U014,REC_D2_T5,2,5,End-of-Event Poster Presentations,18187.00,18195.20,Speaker 68,I am <HS-10> from Table 4. We questioned who is represented when an AI tool helps prioritize services.
+D2T5_COPY_W2_D2-A3_U015,REC_D2_T5,2,5,End-of-Event Poster Presentations,18201.00,18209.20,Speaker 69,"I am <MD-4>, a physician from Table 4. Can you name a possible harm from the missing information?"
+D2T5_COPY_W2_D2-A3_U016,REC_D2_T5,2,5,End-of-Event Poster Presentations,18215.00,18223.20,Speaker 68,The model could overlook someone with a serious need if its inputs do not capture their circumstances.
+D2T5_COPY_W2_D2-A3_U017,REC_D2_T5,2,5,End-of-Event Poster Presentations,18229.00,18237.20,Speaker 61,"Table 5, please."
+D2T5_COPY_W2_D2-A3_U018,REC_D2_T5,2,5,End-of-Event Poster Presentations,18243.00,18251.20,Speaker 70,I am <HS-14> from Table 5. Our poster marks the difference between generated text and evidence verified independently.
+D2T5_COPY_W2_D2-A3_U019,REC_D2_T5,2,5,End-of-Event Poster Presentations,18257.00,18265.20,Speaker 71,"I am <MD-5>, the physician from Table 5. How would a reader use that distinction?"
+D2T5_COPY_W2_D2-A3_U020,REC_D2_T5,2,5,End-of-Event Poster Presentations,18271.00,18279.20,Speaker 70,They can check the linked evidence rather than treating a fluent summary as a medical conclusion.
+D2T5_COPY_W2_D2-A3_U021,REC_D2_T5,2,5,End-of-Event Poster Presentations,18285.00,18293.20,Speaker 61,We will finish with Table 6.
+D2T5_D2-A3_SIDE01,REC_D2_T5,2,5,End-of-Event Poster Presentations,18290.00,18298.00,Speaker 6,The poster question helped us notice one claim without a cited source.
+D2T5_COPY_W2_D2-A3_U022,REC_D2_T5,2,5,End-of-Event Poster Presentations,18299.00,18307.20,Speaker 72,I am <HS-18> from Table 6. We redesigned our chart to make missing values and uncertainty visible.
+D2T5_D2-A3_SIDE02,REC_D2_T5,2,5,End-of-Event Poster Presentations,18302.00,18310.00,Speaker 1,Would removing that unsupported claim strengthen the final message?
+D2T5_COPY_W2_D2-A3_U023,REC_D2_T5,2,5,End-of-Event Poster Presentations,18313.00,18321.20,Speaker 73,"I am <DS-6>, data scientist from Table 6. What did the redesign change for the audience?"
+D2T5_D2-A3_SIDE03,REC_D2_T5,2,5,End-of-Event Poster Presentations,18314.00,18322.00,Speaker 2,"Yes, and we can explain the limitation instead of filling the gap with an AI guess."
+D2T5_D2-A3_SIDE04,REC_D2_T5,2,5,End-of-Event Poster Presentations,18326.00,18334.00,Speaker 3,That is an appropriate distinction between a finding and a recommendation.
+D2T5_COPY_W2_D2-A3_U024,REC_D2_T5,2,5,End-of-Event Poster Presentations,18327.00,18335.20,Speaker 72,The chart no longer implies that every group was measured equally well.
+D2T5_COPY_W2_D2-A3_U025,REC_D2_T5,2,5,End-of-Event Poster Presentations,18341.00,18349.20,Speaker 61,Thank you to all six teams. This closes our fictional event.
