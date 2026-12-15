@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use or adapt this software, please cite it as below. APA 7 and Chicago forms are in docs/APA_7_SOFTWARE_CITATION.md."
+title: "Modular Dialogue Analysis Workflow (A–H): Synthetic Demonstration Software"
+type: software
+authors:
+  - family-names: "Jessen Eller"
+    given-names: "Kathryn"
+version: "1.0.0"
+date-released: 2026-12-14
+doi: "10.5281/zenodo.23425475"
+url: "https://doi.org/10.5281/zenodo.23425475"
+repository-code: "https://github.com/KJ-sv/Modular-Dialogue-Analysis"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+abstract: "Fictional-data demonstration of a modular workflow (stages A–H) for analyzing dialogue from team-based events: transcript checks, de-identification and reconciliation, turn construction, role networks, thematic coding, interaction classification, rule checks and regression tests. Not a reproduction of empirical findings."

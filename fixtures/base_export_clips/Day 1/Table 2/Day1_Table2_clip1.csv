@@ -1,0 +1,30 @@
+﻿utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D1T2_COPY_W1_ANN001,REC_D1_T2,1,2,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm Anya, your Day 1 lead. We'll start with table conversations."
+D1T2_COPY_W1_ANN002,REC_D1_T2,1,2,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+D1T2_COPY_W1_ANN003,REC_D1_T2,1,2,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+D1T2U001,REC_D1_T2,1,2,Exploration and Evidence Evaluation,308.60,314.58,Speaker 1,"Hello, I am Darnell, the teacher at this table. Welcome Malik, Sofia, and Ethan."
+D1T2U002,REC_D1_T2,1,2,Exploration and Evidence Evaluation,316.33,320.83,Speaker 2,"I am Malik, and I want to understand the evidence."
+D1T2U003,REC_D1_T2,1,2,Exploration and Evidence Evaluation,323.13,328.00,Speaker 5,My name is Sofia; I will keep track of our questions.
+D1T2U004,REC_D1_T2,1,2,Exploration and Evidence Evaluation,329.20,333.33,Speaker 6,"I am Ethan, and I can document the decisions."
+D1T2U005,REC_D1_T2,1,2,Exploration and Evidence Evaluation,335.08,341.06,Speaker 3,"I am Marcus, the physician mentor. We can discuss implications without giving medical advice."
+D1T2U006,REC_D1_T2,1,2,Exploration and Evidence Evaluation,343.36,350.45,Speaker 4,"I am Andre, the data scientist. I will focus on what the evidence can and cannot show."
+D1T2U007,REC_D1_T2,1,2,Exploration and Evidence Evaluation,541.65,547.63,Speaker 1,Our question concerns a chatbot answer that looks convincing but includes an unsupported claim.
+D1T2U008,REC_D1_T2,1,2,Exploration and Evidence Evaluation,549.38,555.73,Speaker 2,The response sounds like a doctor even though we did not give it a source.
+D1T2U009,REC_D1_T2,1,2,Exploration and Evidence Evaluation,558.03,562.53,Speaker 3,A confident tone cannot establish that medical information is correct.
+D1T2U010,REC_D1_T2,1,2,Exploration and Evidence Evaluation,563.73,569.34,Speaker 5,I asked where the recommendation came from and it gave a named article.
+D1T2U011,REC_D1_T2,1,2,Exploration and Evidence Evaluation,571.09,577.07,Speaker 4,We should check that the article exists and whether it actually supports the statement.
+D1T2U012,REC_D1_T2,1,2,Exploration and Evidence Evaluation,579.37,584.61,Speaker 6,It might have invented the citation. Could we open the source independently?
+D1T2U013,REC_D1_T2,1,2,Exploration and Evidence Evaluation,585.81,589.20,Speaker 1,What would we record about our attempt?
+D1T2U014,REC_D1_T2,1,2,Exploration and Evidence Evaluation,590.95,596.56,Speaker 2,"The exact prompt, response, claimed source, and what we found when checking it."
+D1T2U015,REC_D1_T2,1,2,Exploration and Evidence Evaluation,598.86,605.21,Speaker 4,That creates an audit trail rather than a memory of whether the answer felt plausible.
+D1T2U016,REC_D1_T2,1,2,Exploration and Evidence Evaluation,606.41,610.91,Speaker 3,And health advice requires stronger evidence than a plausible paragraph.
+D1T2U017,REC_D1_T2,1,2,Exploration and Evidence Evaluation,612.66,619.75,Speaker 5,"If we ask the chatbot to admit uncertainty, it might just say what we want to hear."
+D1T2U018,REC_D1_T2,1,2,Exploration and Evidence Evaluation,622.05,628.40,Speaker 4,That is why changing a prompt is not the same as independently validating an answer.
+D1T2U019,REC_D1_T2,1,2,Exploration and Evidence Evaluation,629.60,635.58,Speaker 6,We should test whether it changes when we challenge it with a wrong assumption.
+D1T2U020,REC_D1_T2,1,2,Exploration and Evidence Evaluation,637.33,641.46,Speaker 1,How will you distinguish a revision from a correction?
+D1T2U021,REC_D1_T2,1,2,Exploration and Evidence Evaluation,643.76,649.00,Speaker 2,A correction should be supported by a source we can actually verify.
+D1T2U022,REC_D1_T2,1,2,Exploration and Evidence Evaluation,650.20,654.33,Speaker 3,A professional can help interpret evidence that remains unclear.
+D1T2U023,REC_D1_T2,1,2,Exploration and Evidence Evaluation,656.08,661.32,Speaker 5,I would not use this answer alone to make a healthcare choice.
+D1T2_SYNNAME1,REC_D1_T2,1,2,Exploration and Evidence Evaluation,850.00,858.00,Speaker 1,"Before we continue, could Sofeeya check whether the example dataset is complete?"
+D1T2_SYNTECH1,REC_D1_T2,1,2,Exploration and Evidence Evaluation,910.00,919.00,Speaker 6,We wrote cobayo in the speech-to-text output while discussing a code assistant.
+D1T2_SYNALLOW,REC_D1_T2,1,2,Exploration and Evidence Evaluation,980.00,989.00,Speaker 4,Our coLab notebook labels a Scoutlier scenario using doctronics as a toy label.

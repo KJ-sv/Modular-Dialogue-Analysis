@@ -1,0 +1,37 @@
+{
+  "scope": "Fictional, researcher-interpretable examples; expected fields are test assumptions, not original-study human labels.",
+  "thematic": [
+    {"name":"ENG meaningful task question", "turns":[["HS","We have a meaningful question about the evidence from our activity."]], "positive":["ENG"], "negative":["CAIE","TC"]},
+    {"name":"STEM enacted practice", "turns":[["HS","We compared the data and plotted sample size from the dataset."]], "positive":["STEM","ENG"], "negative":["CAIE"]},
+    {"name":"EA shapes the inquiry", "turns":[["HS","Why do these results differ? We should revise our comparison and test it."]], "positive":["EA","ENG"], "negative":["CAIE"]},
+    {"name":"CAIE particular AI output with evidence", "turns":[["HS","The AI model output predicted a diagnosis, but we should verify its source and compare with the dataset."]], "positive":["CAIE","EA","ENG"], "negative":[]},
+    {"name":"ECU conceptual explanation", "turns":[["HS","The classification model works by using training data because labels influence the prediction."]], "positive":["ECU","ENG"], "negative":["CAIE"]},
+    {"name":"AILR specific AI failure", "turns":[["HS","The AI model output has a risk because training data omitted rare cases and may be biased."]], "positive":["AILR","ENG"], "negative":["SYS"]},
+    {"name":"SYS institutional consequence", "turns":[["HS","The AI system at our hospital affects insurance decisions and equity in access to care."]], "positive":["SYS","ENG"], "negative":["TC"]},
+    {"name":"TC conditional reliance", "turns":[["HS","We should not rely on the AI model for medical decisions unless a clinician verifies the source."]], "positive":["TC","ENG"], "negative":["CAIE"]},
+    {"name":"Negative bare bias", "turns":[["HS","The AI model has bias and that is bad."]], "positive":[], "negative":["AILR"]},
+    {"name":"Negative chart preference", "turns":[["HS","I would rather see a chart instead of a table."]], "positive":[], "negative":["STEM","EA"]},
+    {"name":"Negative blanket trust", "turns":[["HS","I trust AI for everything because it is good."]], "positive":[], "negative":["TC"]},
+    {"name":"Negative institution-only", "turns":[["HS","The AI model is in the hospital."]], "positive":[], "negative":["SYS"]},
+    {"name":"Negative unsupported CAIE", "turns":[["HS","We should check the AI model."]], "positive":[], "negative":["CAIE"]},
+    {"name":"Negative off-task greeting", "turns":[["HS","Hello."],["Teacher","Good morning."]], "positive":[], "negative":["ENG","STEM","EA","CAIE","ECU","AILR","SYS","TC"]},
+    {"name":"Negative adult-only thematic", "turns":[["Teacher","We compared the data and plotted sample size from the dataset."]], "positive":[], "negative":["ENG","STEM","EA","CAIE","ECU","AILR","SYS","TC"]},
+    {"name":"Bounded adult AI context enables student SYS", "turns":[["Teacher","The hospital wants to use AI to decide patient access."],["HS","That means the hospital should require clinician oversight before coverage decisions are final."]], "positive":["SYS"], "negative":["TC"]},
+    {"name":"Bounded adult AI context enables student TC", "turns":[["Teacher","The AI gave a diagnosis."],["HS","We should not use it for medical decisions unless a clinician verifies the source."]], "positive":["TC"], "negative":["CAIE"]},
+    {"name":"Short proposal with specific bounded referent", "turns":[["Teacher","We have two model outputs that disagree."],["HS","Test both!"]], "positive":["STEM","EA"], "negative":["TC"]},
+    {"name":"Unsubstantiated short proposal", "turns":[["HS","Test both!"]], "positive":[], "negative":["STEM"]},
+    {"name":"Contradicted role cannot count as student", "turns":[["HS","We compared the data and plotted sample size from the dataset.","conflict"]], "positive":[], "negative":["ENG","STEM"]}
+  ],
+  "interaction": [
+    {"name":"U material role unresolved", "turns":[["HS","We compared oxygen readings at two sites."],["Unresolved","The oxygen measurement differs because circulation changes the reading."]], "level":"U"},
+    {"name":"0 off-task", "turns":[["HS","Hello."],["Teacher","Thanks."]], "level":"0"},
+    {"name":"1 instructional exposure", "turns":[["MD","To check oxygen measurements, follow the sensor directions and record the reading."],["HS","Okay."]], "level":"1"},
+    {"name":"2 application without uptake", "turns":[["HS","We measured oxygen readings at two sites and checked the sensor."],["MD","Good, keep going."]], "level":"2"},
+    {"name":"3 substantive cross-role uptake", "turns":[["HS","We compared oxygen readings on the toe and finger, and the toe measurement was lower."],["MD","The toe measurement can be lower because circulation changes the sensor reading, so compare a second site."]], "level":"3"},
+    {"name":"4 joint developed output", "turns":[["HS","We compared oxygen readings on the toe and finger, and the toe measurement was lower."],["MD","The toe measurement can be lower because circulation changes the sensor reading, so compare a second site."],["HS","We revised our measurement test to compare the toe and finger twice, following the circulation concern."]], "level":"4"},
+    {"name":"No student ceiling 1", "turns":[["Teacher","We compared oxygen measurements at two sites because the readings differed."],["MD","The oxygen measurements differ because circulation changes the readings and we should repeat the test."]], "max_level":"1"},
+    {"name":"Contextless token adjacency is not uptake", "turns":[["HS","We compared oxygen readings and the toe measurement was lower."],["MD","Yes, great, that is a good point."]], "max_level":"2"},
+    {"name":"Teacher praise not Level 4", "turns":[["HS","We compared oxygen readings and the toe measurement was lower."],["MD","Yes, let us compare the oxygen readings again."],["HS","Okay."]], "max_level":"2"},
+    {"name":"Contradicted student role requires U", "turns":[["HS","We compared oxygen readings and the toe measurement was lower.","conflict"],["MD","The oxygen reading is lower because circulation changes in the toe."]], "level":"U"}
+  ]
+}

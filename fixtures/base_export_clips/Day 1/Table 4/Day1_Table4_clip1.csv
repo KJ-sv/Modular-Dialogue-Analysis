@@ -1,0 +1,31 @@
+﻿utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D1T4_COPY_W1_ANN001,REC_D1_T4,1,4,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm Anya, your Day 1 lead. We'll start with table conversations."
+D1T4_COPY_W1_ANN002,REC_D1_T4,1,4,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+D1T4_COPY_W1_ANN003,REC_D1_T4,1,4,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+D1T4U001,REC_D1_T4,1,4,Exploration and Evidence Evaluation,311.20,317.18,Speaker 1,"Hello, I am Jasmine, the teacher at this table. Welcome Amir, Olivia, and Camila."
+D1T4U002,REC_D1_T4,1,4,Exploration and Evidence Evaluation,318.93,323.43,Speaker 2,"I am Amir, and I want to understand the evidence."
+D1T4U003,REC_D1_T4,1,4,Exploration and Evidence Evaluation,325.73,330.60,Speaker 5,My name is Olivia; I will keep track of our questions.
+D1T4U004,REC_D1_T4,1,4,Exploration and Evidence Evaluation,331.80,335.93,Speaker 6,"I am Camila, and I can document the decisions."
+D1T4U005,REC_D1_T4,1,4,Exploration and Evidence Evaluation,337.68,343.66,Speaker 3,"I am Daniel, the physician mentor. We can discuss implications without giving medical advice."
+D1T4U006,REC_D1_T4,1,4,Exploration and Evidence Evaluation,345.96,353.05,Speaker 4,"I am Carlos, the data scientist. I will focus on what the evidence can and cannot show."
+D1T4U007,REC_D1_T4,1,4,Exploration and Evidence Evaluation,544.25,549.49,Speaker 1,Our team is examining a prototype that ranks requests for medical resources.
+D1T4U008,REC_D1_T4,1,4,Exploration and Evidence Evaluation,551.24,556.85,Speaker 2,The priority score changes when we enter different information for two fictional patients.
+D1T4U009,REC_D1_T4,1,4,Exploration and Evidence Evaluation,559.15,565.87,Speaker 3,"A ranking can be useful, but the system cannot determine what fairness means for a community."
+D1T4U010,REC_D1_T4,1,4,Exploration and Evidence Evaluation,567.07,571.57,Speaker 5,One rule favors the person with the highest predicted benefit.
+D1T4U011,REC_D1_T4,1,4,Exploration and Evidence Evaluation,573.32,577.82,Speaker 4,"That is an optimization choice, not a neutral scientific fact."
+D1T4U012,REC_D1_T4,1,4,Exploration and Evidence Evaluation,580.12,584.99,Speaker 6,What if the available data are less complete for one neighborhood?
+D1T4U013,REC_D1_T4,1,4,Exploration and Evidence Evaluation,586.19,589.39,Speaker 1,How would you investigate that possibility?
+D1T4U014,REC_D1_T4,1,4,Exploration and Evidence Evaluation,591.14,596.01,Speaker 2,Compare missing information across groups and see how the score responds.
+D1T4U015,REC_D1_T4,1,4,Exploration and Evidence Evaluation,598.31,603.55,Speaker 4,Also record which variables the score uses and why they were selected.
+D1T4U016,REC_D1_T4,1,4,Exploration and Evidence Evaluation,604.75,608.88,Speaker 3,"In real care, professionals need to interpret individual circumstances."
+D1T4U017,REC_D1_T4,1,4,Exploration and Evidence Evaluation,610.63,616.24,Speaker 5,Our first rule might penalize people who have less access to past care.
+D1T4U018,REC_D1_T4,1,4,Exploration and Evidence Evaluation,618.54,624.15,Speaker 6,I want the poster to show that a design choice can redistribute risk.
+D1T4U019,REC_D1_T4,1,4,Exploration and Evidence Evaluation,625.35,629.85,Speaker 1,What choices would users or communities need a voice in?
+D1T4U020,REC_D1_T4,1,4,Exploration and Evidence Evaluation,631.60,636.84,Speaker 2,They should help decide what outcomes the system is trying to protect.
+D1T4U021,REC_D1_T4,1,4,Exploration and Evidence Evaluation,639.14,644.01,Speaker 4,And there should be a way to challenge an incorrect input.
+D1T4U022,REC_D1_T4,1,4,Exploration and Evidence Evaluation,645.21,650.08,Speaker 5,So we cannot present one ranking as the uniquely correct answer.
+D1T4_SYNNAME1,REC_D1_T4,1,4,Exploration and Evidence Evaluation,850.00,858.00,Speaker 1,"Before we continue, could Ahmeer check whether the example dataset is complete?"
+D1T4_SYNNAME2,REC_D1_T4,1,4,Exploration and Evidence Evaluation,863.00,871.00,Speaker 1,"Before we continue, could Cameela check whether the example dataset is complete?"
+D1T4_SYNTECH1,REC_D1_T4,1,4,Exploration and Evidence Evaluation,910.00,919.00,Speaker 6,Someone described the fictional classroom activity as Scott Bio rather than the platform name.
+D1T4_SYNTECH2,REC_D1_T4,1,4,Exploration and Evidence Evaluation,923.00,932.00,Speaker 6,The recording says CadGCP in the AI prompt discussion.
+D1T4_SYNALLOW,REC_D1_T4,1,4,Exploration and Evidence Evaluation,980.00,989.00,Speaker 4,We mentioned Mark Zuckerberg and Taylor Swift as examples of famous people whose names appear in model outputs.

@@ -1,0 +1,3 @@
+# Default Python dependencies for Presidio-based MethodsX synthetic workflow.
+# Python 3.12 recommended; see setup/README.md for the spaCy model install.
+-r setup/requirements-presidio.txt

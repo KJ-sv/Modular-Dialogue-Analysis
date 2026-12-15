@@ -1,0 +1,47 @@
+﻿utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D2T2_COPY_W2_ANN001,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,42.00,51.00,Speaker 51,"Welcome back. I'm Rebecca, your Day 2 lead. Please revisit your evidence and prepare a poster."
+D2T2_COPY_W2_ANN002,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,59.00,68.00,Speaker 51,Today we will compare team interpretations across tables and close with six poster presentations.
+D2T2_COPY_W2_ANN003,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,75.00,84.00,Speaker 51,"A well-supported limitation is a research finding, not a failure. Keep the questions that remain open."
+D2T2U001,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,308.60,313.84,Speaker 1,Welcome back to Table 2. We are revisiting our chatbot verification questions.
+D2T2U002,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,315.59,319.72,Speaker 2,I am Malik; I checked our notes from yesterday.
+D2T2U003,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,322.02,326.15,Speaker 5,"I am Sofia, and I have the poster draft."
+D2T2U004,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,327.35,332.22,Speaker 6,I am Ethan; I brought the questions we could not answer.
+D2T2U005,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,333.97,339.58,Speaker 3,I am Marcus; let us check whether the clinical implications are stated carefully.
+D2T2U006,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,341.88,346.75,Speaker 4,I am Andre; I can review the evidence and figure labels.
+D2T2U007,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,537.95,541.34,Speaker 1,What did our follow-up source check show?
+D2T2U008,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,543.09,548.70,Speaker 2,"Two links were real, but one did not say what the chatbot claimed."
+D2T2U009,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,551.00,556.61,Speaker 4,That is a useful example of why matching a title is not enough.
+D2T2U010,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,557.81,563.42,Speaker 5,Our first poster draft called all three citations fake. That would be inaccurate.
+D2T2U011,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,565.17,569.67,Speaker 3,The distinction matters: the evidence may exist but be misrepresented.
+D2T2U012,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,571.97,576.47,Speaker 6,"Let us classify each claim as supported, unsupported, or unresolved."
+D2T2U013,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,577.67,581.80,Speaker 1,What evidence do we need before calling something supported?
+D2T2U014,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,583.55,589.53,Speaker 6,"A source that contains the claim, is relevant to the context, and is trustworthy."
+D2T2U015,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,591.83,596.33,Speaker 4,I suggest retaining the original prompt alongside the verification record.
+D2T2U016,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,597.53,602.40,Speaker 2,Then readers can see what changed when we asked follow-up questions.
+D2T2U017,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,604.15,609.02,Speaker 3,"Please add that this is an example, not clinical decision support."
+D2T2U018,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,611.32,617.67,Speaker 5,I can rewrite the headline from chatbot got it wrong to confident language needs verification.
+D2T2U019,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,618.87,622.63,Speaker 1,Does that headline describe our data more precisely?
+D2T2U020,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,624.38,628.88,Speaker 6,"Yes, because one assertion remains unresolved instead of definitely false."
+D2T2U021,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,631.18,636.42,Speaker 4,We should show the unresolved category rather than force a binary answer.
+D2T2U022,REC_D2_T2,2,2,Poster Synthesis and Mentor Review,637.62,642.12,Speaker 2,"That makes uncertainty visible, not a failure of the poster."
+D2T2_COPY_W2_D2-A2_U001,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7205.00,7213.20,Speaker 51,I am Rebecca. We will hear one question from each table before finalizing the posters.
+D2T2_COPY_W2_D2-A2_U002,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7219.00,7227.20,Speaker 52,I am Jayden from Table 1. We separated measurement consistency from accuracy; how can we show both limits clearly?
+D2T2_COPY_W2_D2-A2_U003,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7233.00,7241.20,Speaker 53,I am Andre from Table 2. A short legend could show what was observed and what was not measured.
+D2T2_COPY_W2_D2-A2_U004,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7247.00,7255.20,Speaker 54,I am Sofia from Table 2. Our chatbot summary seemed complete until we checked a missing exclusion criterion.
+D2T2_COPY_W2_D2-A2_U005,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7261.00,7269.20,Speaker 55,I am Elena from Table 3. How did that missing criterion affect the conclusion?
+D2T2_COPY_W2_D2-A2_U006,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7275.00,7283.20,Speaker 54,"It narrowed the population for which the claim could apply, so we rewrote the recommendation."
+D2T2_COPY_W2_D2-A2_U007,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7289.00,7297.20,Speaker 56,"I am Isabella from Table 3. Our image examples looked accurate, but the selection of examples was too limited."
+D2T2_COPY_W2_D2-A2_U008,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7303.00,7311.20,Speaker 57,I am Olivia from Table 4. We had the same problem with which patient needs were represented.
+D2T2_COPY_W2_D2-A2_U009,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7317.00,7325.20,Speaker 58,"I am Fatima, the physician at Table 5. Can those limits be stated in the main conclusion rather than only a footnote?"
+D2T2_COPY_W2_D2-A2_U010,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7331.00,7339.20,Speaker 57,Yes. We decided to make the limitation part of the headline.
+D2T2_COPY_W2_D2-A2_U011,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7345.00,7353.20,Speaker 59,I am Mia from Table 5. We want readers to distinguish a useful summary from a verified clinical fact.
+D2T2_COPY_W2_D2-A2_U012,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7359.00,7367.20,Speaker 60,I am Owen from Table 6. We can label verified sources separately from generated wording.
+D2T2_COPY_W2_D2-A2_U013,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7373.00,7381.20,Speaker 61,I am Grace from Table 6. Our graphs should also explain which observations were excluded.
+D2T2_COPY_W2_D2-A2_U014,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7387.00,7395.20,Speaker 51,Do any of these suggestions change another table’s decision?
+D2T2_COPY_W2_D2-A2_U015,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7401.00,7409.20,Speaker 52,Yes. I will add a limitation headline like Table 4 proposed.
+D2T2_COPY_W2_D2-A2_U016,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7415.00,7423.20,Speaker 54,And I will add a source column like Table 6 described.
+D2T2_D2-A2_SIDE01,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7420.00,7428.00,Speaker 2,A different table questioned the group average. Our draft also needs a subgroup view.
+D2T2_COPY_W2_D2-A2_U017,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7429.00,7437.20,Speaker 51,Those are concrete revisions. Please record the reasons beside the changes.
+D2T2_D2-A2_SIDE02,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7432.00,7440.00,Speaker 3,What should we revise rather than merely add to the notes?
+D2T2_D2-A2_SIDE03,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7444.00,7452.00,Speaker 5,We should revise our conclusion to say the evidence is incomplete.
+D2T2_D2-A2_SIDE04,REC_D2_T2,2,2,Cross-Table Evidence Exchange,7456.00,7464.00,Speaker 4,I agree. The plot should show both sample size and missing values.

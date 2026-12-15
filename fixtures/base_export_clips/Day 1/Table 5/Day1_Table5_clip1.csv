@@ -1,0 +1,29 @@
+﻿utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D1T5_COPY_W1_ANN001,REC_D1_T5,1,5,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm Anya, your Day 1 lead. We'll start with table conversations."
+D1T5_COPY_W1_ANN002,REC_D1_T5,1,5,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+D1T5_COPY_W1_ANN003,REC_D1_T5,1,5,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+D1T5U001,REC_D1_T5,1,5,Exploration and Evidence Evaluation,312.50,318.48,Speaker 1,"Hello, I am Victor, the teacher at this table. Welcome Elijah, Mia, and Rowan."
+D1T5U002,REC_D1_T5,1,5,Exploration and Evidence Evaluation,320.23,324.73,Speaker 2,"I am Elijah, and I want to understand the evidence."
+D1T5U003,REC_D1_T5,1,5,Exploration and Evidence Evaluation,327.03,331.90,Speaker 5,My name is Mia; I will keep track of our questions.
+D1T5U004,REC_D1_T5,1,5,Exploration and Evidence Evaluation,333.10,337.23,Speaker 6,"I am Rowan, and I can document the decisions."
+D1T5U005,REC_D1_T5,1,5,Exploration and Evidence Evaluation,338.98,344.96,Speaker 3,"I am Fatima, the physician mentor. We can discuss implications without giving medical advice."
+D1T5U006,REC_D1_T5,1,5,Exploration and Evidence Evaluation,347.26,354.35,Speaker 4,"I am Leila, the data scientist. I will focus on what the evidence can and cannot show."
+D1T5U007,REC_D1_T5,1,5,Exploration and Evidence Evaluation,545.55,550.79,Speaker 1,We are testing whether a language model can summarize fictional patient instructions.
+D1T5U008,REC_D1_T5,1,5,Exploration and Evidence Evaluation,552.54,558.89,Speaker 2,"It shortened the instructions, but it also dropped a warning about when to seek help."
+D1T5U009,REC_D1_T5,1,5,Exploration and Evidence Evaluation,561.19,566.43,Speaker 3,Leaving out a safety condition can change what the original message means.
+D1T5U010,REC_D1_T5,1,5,Exploration and Evidence Evaluation,567.63,571.39,Speaker 5,Maybe the prompt should say never remove warnings.
+D1T5U011,REC_D1_T5,1,5,Exploration and Evidence Evaluation,573.14,578.01,Speaker 4,"That could help, but we still need to inspect the output."
+D1T5U012,REC_D1_T5,1,5,Exploration and Evidence Evaluation,580.31,584.81,Speaker 6,Could we compare each generated sentence with the original information?
+D1T5U013,REC_D1_T5,1,5,Exploration and Evidence Evaluation,586.01,589.40,Speaker 1,What would count as an unacceptable change?
+D1T5U014,REC_D1_T5,1,5,Exploration and Evidence Evaluation,591.15,596.02,Speaker 2,"A new medical claim, a missing caution, or a changed number."
+D1T5U015,REC_D1_T5,1,5,Exploration and Evidence Evaluation,598.32,603.56,Speaker 3,Context matters too. Accurate words can be misleading if they lose qualifiers.
+D1T5U016,REC_D1_T5,1,5,Exploration and Evidence Evaluation,604.76,610.00,Speaker 4,We can make a checklist and compare two prompt versions against it.
+D1T5U017,REC_D1_T5,1,5,Exploration and Evidence Evaluation,611.75,617.73,Speaker 5,I thought the shorter response was better just because it was easier to read.
+D1T5U018,REC_D1_T5,1,5,Exploration and Evidence Evaluation,620.03,624.16,Speaker 6,"Readability matters, but only if the meaning stays intact."
+D1T5U019,REC_D1_T5,1,5,Exploration and Evidence Evaluation,625.36,629.49,Speaker 1,How could we describe that tradeoff in the presentation?
+D1T5U020,REC_D1_T5,1,5,Exploration and Evidence Evaluation,631.24,635.74,Speaker 2,We can show the easier-to-read version beside the dropped warning.
+D1T5U021,REC_D1_T5,1,5,Exploration and Evidence Evaluation,638.04,643.28,Speaker 3,Please state that the fictional material is not advice for real patients.
+D1T5U022,REC_D1_T5,1,5,Exploration and Evidence Evaluation,644.48,650.09,Speaker 4,And keep the prompt and output so someone else can repeat the comparison.
+D1T5_SYNNAME1,REC_D1_T5,1,5,Exploration and Evidence Evaluation,850.00,858.00,Speaker 1,"Before we continue, could Fateemah check whether the example dataset is complete?"
+D1T5_SYNTECH1,REC_D1_T5,1,5,Exploration and Evidence Evaluation,910.00,919.00,Speaker 6,I said Caul while comparing different language models.
+D1T5_SYNALLOW,REC_D1_T5,1,5,Exploration and Evidence Evaluation,980.00,989.00,Speaker 4,The classroom Chrombook typo is intentionally preserved in the synthetic allow list.

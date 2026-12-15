@@ -1,0 +1,46 @@
+﻿utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D2T6_COPY_W2_ANN001,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,42.00,51.00,Speaker 51,"Welcome back. I'm Rebecca, your Day 2 lead. Please revisit your evidence and prepare a poster."
+D2T6_COPY_W2_ANN002,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,59.00,68.00,Speaker 51,Today we will compare team interpretations across tables and close with six poster presentations.
+D2T6_COPY_W2_ANN003,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,75.00,84.00,Speaker 51,"A well-supported limitation is a research finding, not a failure. Keep the questions that remain open."
+D2T6U001,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,313.80,319.04,Speaker 1,Welcome back to Table 6. We are revisiting our data visualization questions.
+D2T6U002,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,320.79,324.92,Speaker 2,I am Liam; I checked our notes from yesterday.
+D2T6U003,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,327.22,331.35,Speaker 5,"I am Ava, and I have the poster draft."
+D2T6U004,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,332.55,337.42,Speaker 6,I am Grace; I brought the questions we could not answer.
+D2T6U005,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,339.17,344.78,Speaker 3,I am Gabriel; let us check whether the clinical implications are stated carefully.
+D2T6U006,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,347.08,351.95,Speaker 4,I am Owen; I can review the evidence and figure labels.
+D2T6U007,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,543.15,548.02,Speaker 1,The group made three plots. Which one best supports careful interpretation?
+D2T6U008,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,549.77,554.27,Speaker 5,The dot plot shows variation and the number of observations.
+D2T6U009,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,556.57,561.81,Speaker 4,"It is useful, but please show the units and a consistent scale."
+D2T6U010,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,563.01,568.25,Speaker 2,We can also show the truncated-axis chart as a warning about framing.
+D2T6U011,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,570.00,575.98,Speaker 3,How will you prevent the warning chart from being mistaken for our actual conclusion?
+D2T6U012,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,578.28,582.04,Speaker 6,Label it example of a potentially misleading display.
+D2T6U013,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,583.24,586.63,Speaker 1,What uncertainty should accompany the recommended plot?
+D2T6U014,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,588.38,592.88,Speaker 2,The sample is fictional and too small to generalize from.
+D2T6U015,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,595.18,599.68,Speaker 4,Correct. It does not justify a causal or population-level claim.
+D2T6U016,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,600.88,606.49,Speaker 5,We could ask visitors what conclusion they draw before showing the alternate axis.
+D2T6U017,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,608.24,614.22,Speaker 3,"That would illustrate interpretation, as long as it is not treated as participant research."
+D2T6U018,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,616.52,622.13,Speaker 6,We should write the question as what else would you need to know.
+D2T6U019,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,623.33,627.83,Speaker 1,That invites evidence seeking rather than guessing a correct answer.
+D2T6U020,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,629.58,634.45,Speaker 2,Let us include a reminder to inspect scales and missing values.
+D2T6U021,REC_D2_T6,2,6,Poster Synthesis and Mentor Review,636.75,642.73,Speaker 4,I agree; we can also share the small fictional data table with the plots.
+D2T6_COPY_W2_D2-A2_U001,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7205.00,7213.20,Speaker 51,I am Rebecca. We will hear one question from each table before finalizing the posters.
+D2T6_COPY_W2_D2-A2_U002,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7219.00,7227.20,Speaker 52,I am Jayden from Table 1. We separated measurement consistency from accuracy; how can we show both limits clearly?
+D2T6_COPY_W2_D2-A2_U003,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7233.00,7241.20,Speaker 53,I am Andre from Table 2. A short legend could show what was observed and what was not measured.
+D2T6_COPY_W2_D2-A2_U004,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7247.00,7255.20,Speaker 54,I am Sofia from Table 2. Our chatbot summary seemed complete until we checked a missing exclusion criterion.
+D2T6_COPY_W2_D2-A2_U005,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7261.00,7269.20,Speaker 55,I am Elena from Table 3. How did that missing criterion affect the conclusion?
+D2T6_COPY_W2_D2-A2_U006,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7275.00,7283.20,Speaker 54,"It narrowed the population for which the claim could apply, so we rewrote the recommendation."
+D2T6_COPY_W2_D2-A2_U007,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7289.00,7297.20,Speaker 56,"I am Isabella from Table 3. Our image examples looked accurate, but the selection of examples was too limited."
+D2T6_COPY_W2_D2-A2_U008,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7303.00,7311.20,Speaker 57,I am Olivia from Table 4. We had the same problem with which patient needs were represented.
+D2T6_COPY_W2_D2-A2_U009,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7317.00,7325.20,Speaker 58,"I am Fatima, the physician at Table 5. Can those limits be stated in the main conclusion rather than only a footnote?"
+D2T6_COPY_W2_D2-A2_U010,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7331.00,7339.20,Speaker 57,Yes. We decided to make the limitation part of the headline.
+D2T6_COPY_W2_D2-A2_U011,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7345.00,7353.20,Speaker 59,I am Mia from Table 5. We want readers to distinguish a useful summary from a verified clinical fact.
+D2T6_COPY_W2_D2-A2_U012,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7359.00,7367.20,Speaker 60,I am Owen from Table 6. We can label verified sources separately from generated wording.
+D2T6_COPY_W2_D2-A2_U013,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7373.00,7381.20,Speaker 61,I am Grace from Table 6. Our graphs should also explain which observations were excluded.
+D2T6_COPY_W2_D2-A2_U014,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7387.00,7395.20,Speaker 51,Do any of these suggestions change another table’s decision?
+D2T6_COPY_W2_D2-A2_U015,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7401.00,7409.20,Speaker 52,Yes. I will add a limitation headline like Table 4 proposed.
+D2T6_COPY_W2_D2-A2_U016,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7415.00,7423.20,Speaker 54,And I will add a source column like Table 6 described.
+D2T6_D2-A2_SIDE01,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7420.00,7428.00,Speaker 2,A different table questioned the group average. Our draft also needs a subgroup view.
+D2T6_COPY_W2_D2-A2_U017,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7429.00,7437.20,Speaker 51,Those are concrete revisions. Please record the reasons beside the changes.
+D2T6_D2-A2_SIDE02,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7432.00,7440.00,Speaker 3,What should we revise rather than merely add to the notes?
+D2T6_D2-A2_SIDE03,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7444.00,7452.00,Speaker 5,We should revise our conclusion to say the evidence is incomplete.
+D2T6_D2-A2_SIDE04,REC_D2_T6,2,6,Cross-Table Evidence Exchange,7456.00,7464.00,Speaker 4,I agree. The plot should show both sample size and missing values.

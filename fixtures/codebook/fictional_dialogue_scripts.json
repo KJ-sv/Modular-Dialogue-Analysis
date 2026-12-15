@@ -1,0 +1,370 @@
+[
+  {
+    "conversation_id": "FX-01",
+    "day": 1,
+    "table": 1,
+    "clip": 1,
+    "activity": "Exploration and Evidence Evaluation",
+    "start_seconds": 1403,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Who wants to share what your group worked on?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We compared the AI model predictions by age because older patients were excluded from training data. The false negatives were higher for older patients."
+      },
+      {
+        "speaker": "Speaker 4",
+        "text": "Those older patients could be missed because the model learned mostly from younger cases. We could compare false-negative rates by age and test the prediction threshold."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We decided to combine the false-negative comparison with a revised test plan and require clinician review of uncertain AI predictions before using them for treatment."
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "Our revised test plan includes the clinician review, and we will explain why age differences matter for patient safety."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-02",
+    "day": 1,
+    "table": 2,
+    "clip": 1,
+    "activity": "Exploration and Evidence Evaluation",
+    "start_seconds": 1433,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Can someone from this table start us off?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "Our AI model prediction may be biased because rural patients were underrepresented. Should hospital policy require a clinician to review denied care decisions?"
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "Hospital policy should require clinician review because a mistaken rural patient prediction could deny care. The hospital could audit denied cases and require an appeal process."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "I understand how hospital accountability extends beyond whether the model is accurate."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-03",
+    "day": 1,
+    "table": 3,
+    "clip": 1,
+    "activity": "Exploration and Evidence Evaluation",
+    "start_seconds": 1463,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Tell me where your group landed so far."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We compared the AI diagnosis with the clinician notes because its recommendation differed for this patient. We should verify the record before relying on AI advice for treatment."
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "The diagnosis difference matters because missing symptoms can reverse the AI recommendation. We could compare the patient record with the prediction and require clinical review."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We decided to combine the diagnosis comparison with a revised test plan and clinician review before using that AI recommendation for treatment."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-04",
+    "day": 1,
+    "table": 4,
+    "clip": 1,
+    "activity": "Exploration and Evidence Evaluation",
+    "start_seconds": 1493,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "What did your table notice during this round?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "The pulse oximeter measures oxygen by comparing light absorption because blood changes the sensor signal. Motion can make the reading inaccurate."
+      },
+      {
+        "speaker": "Speaker 4",
+        "text": "The light absorption signal changes with hand motion because the sensor receives less stable light; we could test the oxygen reading again while the hand stays still."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "That helps me explain why movement affected our oxygen measurement."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-05",
+    "day": 1,
+    "table": 5,
+    "clip": 1,
+    "activity": "Exploration and Evidence Evaluation",
+    "start_seconds": 1523,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Walk me through what your group did."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "I checked the AI chatbot citation against the library database because its invented reference did not exist. The model hallucinated a source because its training data omitted that reference."
+      },
+      {
+        "speaker": "Speaker 4",
+        "text": "Your citation check uncovered a hallucinated source because the chatbot predicted plausible text instead of consulting real references. We could compare three answers against the library database."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We decided to revise our evidence test plan by comparing three chatbot answers with actual sources and rejecting invented citations before reporting results."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-06",
+    "day": 1,
+    "table": 6,
+    "clip": 1,
+    "activity": "Exploration and Evidence Evaluation",
+    "start_seconds": 1553,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Which pair would like to go next?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We compared two AI model predictions because our graph showed different error rates across samples."
+      },
+      {
+        "speaker": "Speaker 1",
+        "text": "Good work."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "Thank you."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-07",
+    "day": 1,
+    "table": 1,
+    "clip": 2,
+    "activity": "High School Panel: Questions We Ask AI",
+    "start_seconds": 6433,
+    "turns": [
+      {
+        "speaker": "Speaker 7",
+        "text": "Let's take the next question from this side."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "I checked the AI diagnosis against the hospital record because it omitted an allergy. This is a patient safety risk because missed allergies can cause harm. I would not rely on the recommendation until a clinician reviews it."
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "The omitted allergy is a safety risk because medication recommendations depend on patient history. We could verify the diagnosis against the record before treatment."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "The AI prediction depends on the patient information available. If an allergy is missing from the record, the model cannot account for that risk. That explains why the advice needs an independent clinical check."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-08",
+    "day": 1,
+    "table": 2,
+    "clip": 2,
+    "activity": "Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",
+    "start_seconds": 10083,
+    "turns": [
+      {
+        "speaker": "Speaker 7",
+        "text": "We have time for one more question from the floor."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "Our AI model offers a confident health recommendation, but school policy requires staff review before student health decisions. How should we explain that reliance boundary?"
+      },
+      {
+        "speaker": "Speaker 1",
+        "text": "The school health policy matters because staff remain responsible for student care. We could create a checklist for AI recommendations with independent nurse confirmation."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We decided to combine the school policy with a revised checklist in our recommendation, requiring nurse review before any high-stakes health decision."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-09",
+    "day": 2,
+    "table": 3,
+    "clip": 1,
+    "activity": "Poster Synthesis and Mentor Review",
+    "start_seconds": 2233,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Show me where your poster draft stands now."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We tested the AI classifier with rare cases because the training set omitted many examples. A high threshold caused more false negatives for those cases."
+      },
+      {
+        "speaker": "Speaker 4",
+        "text": "Those rare cases change the false-negative balance because a higher classification threshold can miss sick patients. We could compare two thresholds and calculate sensitivity."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We revised our test plan to compare both classification thresholds and explain the false-negative tradeoff in the final poster."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-10",
+    "day": 2,
+    "table": 4,
+    "clip": 1,
+    "activity": "Poster Synthesis and Mentor Review",
+    "start_seconds": 2333,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "What is the main message on your poster so far?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "Insurance should not automatically deny care based on an AI recommendation because a biased prediction could exclude patients from underrepresented neighborhoods."
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "Insurance denial decisions need an appeal process because underrepresented patients might otherwise lose access to care, so hospital staff should review disputed cases."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "That shows an equity consequence beyond model accuracy."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-11",
+    "day": 2,
+    "table": 5,
+    "clip": 1,
+    "activity": "Cross-Table Evidence Exchange",
+    "start_seconds": 8233,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Which team would like to report back?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We compared the chatbot answer with the clinician guideline because its AI recommendation gave a different medication dose. I would only rely on it after checking the guideline."
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "The medication dose difference could cause harm because the guideline uses patient weight. We could verify the dose against measured weight and consult the clinician."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We decided to combine the weight comparison and clinician review in our revised treatment recommendation before accepting any AI answer."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-12",
+    "day": 2,
+    "table": 6,
+    "clip": 1,
+    "activity": "Cross-Table Evidence Exchange",
+    "start_seconds": 8383,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Let's hear from the next table."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "Our AI model classifies images by learned patterns rather than medical understanding because training labels provide examples. We tested an image and its prediction changed."
+      },
+      {
+        "speaker": "Speaker 4",
+        "text": "That image prediction changes because lighting conditions differ from the labeled training examples; we could compare images under consistent lighting to test the model."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "That suggests the presentation should explain the effect of lighting on image predictions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-13",
+    "day": 2,
+    "table": 1,
+    "clip": 2,
+    "activity": "End-of-Event Poster Presentations",
+    "start_seconds": 18983,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Please introduce your poster for the group."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We checked the AI diagnosis against clinician notes because its prediction missed an allergy. Hospital policy should require clinical review before treatment, and I would only rely on the AI recommendation after a clinician checks the patient record."
+      },
+      {
+        "speaker": "Speaker 3",
+        "text": "The missed allergy could affect patient safety because clinical records contain details the AI diagnosis omitted. We could add a two-step review procedure."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "We decided to combine the patient record check with a revised review procedure in our poster recommendation, requiring clinician confirmation before treatment."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FX-14",
+    "day": 2,
+    "table": 2,
+    "clip": 2,
+    "activity": "End-of-Event Poster Presentations",
+    "start_seconds": 19083,
+    "turns": [
+      {
+        "speaker": "Speaker 1",
+        "text": "Who is presenting for this team today?"
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "I always trust the AI model for everything."
+      },
+      {
+        "speaker": "Speaker 1",
+        "text": "Please describe a specific test or evidence before making that claim."
+      },
+      {
+        "speaker": "Speaker 2",
+        "text": "Okay."
+      }
+    ]
+  }
+]

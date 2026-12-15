@@ -1,0 +1,29 @@
+﻿utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+D1T6_COPY_W1_ANN001,REC_D1_T6,1,6,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm Anya, your Day 1 lead. We'll start with table conversations."
+D1T6_COPY_W1_ANN002,REC_D1_T6,1,6,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+D1T6_COPY_W1_ANN003,REC_D1_T6,1,6,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+D1T6U001,REC_D1_T6,1,6,Exploration and Evidence Evaluation,313.80,319.78,Speaker 1,"Hello, I am Samira, the teacher at this table. Welcome Liam, Ava, and Grace."
+D1T6U002,REC_D1_T6,1,6,Exploration and Evidence Evaluation,321.53,326.03,Speaker 2,"I am Liam, and I want to understand the evidence."
+D1T6U003,REC_D1_T6,1,6,Exploration and Evidence Evaluation,328.33,333.20,Speaker 5,My name is Ava; I will keep track of our questions.
+D1T6U004,REC_D1_T6,1,6,Exploration and Evidence Evaluation,334.40,338.53,Speaker 6,"I am Grace, and I can document the decisions."
+D1T6U005,REC_D1_T6,1,6,Exploration and Evidence Evaluation,340.28,346.26,Speaker 3,"I am Gabriel, the physician mentor. We can discuss implications without giving medical advice."
+D1T6U006,REC_D1_T6,1,6,Exploration and Evidence Evaluation,348.56,355.65,Speaker 4,"I am Owen, the data scientist. I will focus on what the evidence can and cannot show."
+D1T6U007,REC_D1_T6,1,6,Exploration and Evidence Evaluation,546.85,552.09,Speaker 1,We are comparing two charts made from the same small fictional dataset.
+D1T6U008,REC_D1_T6,1,6,Exploration and Evidence Evaluation,553.84,559.45,Speaker 2,One axis starts at zero and the other starts near the smallest value.
+D1T6U009,REC_D1_T6,1,6,Exploration and Evidence Evaluation,561.75,566.25,Speaker 4,"Neither chart changes the observations, but the visual impression changes."
+D1T6U010,REC_D1_T6,1,6,Exploration and Evidence Evaluation,567.45,571.58,Speaker 5,The second chart makes a modest difference look dramatic.
+D1T6U011,REC_D1_T6,1,6,Exploration and Evidence Evaluation,573.33,578.94,Speaker 3,A viewer could mistake that graphic for evidence of a large health effect.
+D1T6U012,REC_D1_T6,1,6,Exploration and Evidence Evaluation,581.24,586.48,Speaker 6,We should show the axis choices and explain how each affects interpretation.
+D1T6U013,REC_D1_T6,1,6,Exploration and Evidence Evaluation,587.68,591.81,Speaker 1,Are there other design choices that change the story?
+D1T6U014,REC_D1_T6,1,6,Exploration and Evidence Evaluation,593.56,597.32,Speaker 2,Whether the values are averages or individual observations.
+D1T6U015,REC_D1_T6,1,6,Exploration and Evidence Evaluation,599.62,603.01,Speaker 4,"Yes, and whether missing data are visible."
+D1T6U016,REC_D1_T6,1,6,Exploration and Evidence Evaluation,604.21,608.71,Speaker 5,Could we make a scatter plot to see the variation?
+D1T6U017,REC_D1_T6,1,6,Exploration and Evidence Evaluation,610.46,616.07,Speaker 3,"That might help, but it would not tell us whether the treatment worked."
+D1T6U018,REC_D1_T6,1,6,Exploration and Evidence Evaluation,618.37,622.13,Speaker 6,We also have only a small fictional sample.
+D1T6U019,REC_D1_T6,1,6,Exploration and Evidence Evaluation,623.33,626.53,Speaker 1,How will you communicate that limitation?
+D1T6U020,REC_D1_T6,1,6,Exploration and Evidence Evaluation,628.28,632.41,Speaker 2,Put sample size and synthetic data in the caption.
+D1T6U021,REC_D1_T6,1,6,Exploration and Evidence Evaluation,634.71,639.58,Speaker 4,And do not add significance claims that we have not tested.
+D1T6U022,REC_D1_T6,1,6,Exploration and Evidence Evaluation,640.78,646.02,Speaker 5,I want readers to compare how the same data invite different conclusions.
+D1T6_SYNNAME1,REC_D1_T6,1,6,Exploration and Evidence Evaluation,850.00,858.00,Speaker 1,"Before we continue, could Sameera check whether the example dataset is complete?"
+D1T6_SYNTECH1,REC_D1_T6,1,6,Exploration and Evidence Evaluation,910.00,919.00,Speaker 6,The device transcript wrote Krom Bok when we discussed student laptops.
+D1T6_SYNALLOW,REC_D1_T6,1,6,Exploration and Evidence Evaluation,980.00,989.00,Speaker 4,The classroom Chrombook typo is intentionally preserved in the synthetic allow list.

@@ -1,0 +1,15 @@
+﻿conversation_id,day,table,source_file,activity,first_start_seconds,expected_level,expected_content_codes,utterance_ids,description
+FX-01,1,1,Day1_Table1_clip1.csv,Exploration and Evidence Evaluation,1403,4,STEM|AILR|ECU|TC,FX-01-U01|FX-01-U02|FX-01-U03|FX-01-U04|FX-01-U05,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-02,1,2,Day1_Table2_clip1.csv,Exploration and Evidence Evaluation,1433,3,SYS|AILR,FX-02-U01|FX-02-U02|FX-02-U03|FX-02-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-03,1,3,Day1_Table3_clip1.csv,Exploration and Evidence Evaluation,1463,4,TC|STEM|CAIE,FX-03-U01|FX-03-U02|FX-03-U03|FX-03-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-04,1,4,Day1_Table4_clip1.csv,Exploration and Evidence Evaluation,1493,3,ECU|STEM,FX-04-U01|FX-04-U02|FX-04-U03|FX-04-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-05,1,5,Day1_Table5_clip1.csv,Exploration and Evidence Evaluation,1523,4,AILR|CAIE|STEM,FX-05-U01|FX-05-U02|FX-05-U03|FX-05-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-06,1,6,Day1_Table6_clip1.csv,Exploration and Evidence Evaluation,1553,2,STEM,FX-06-U01|FX-06-U02|FX-06-U03|FX-06-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-07,1,1,Day1_Table1_clip2.csv,High School Panel: Questions We Ask AI,6433,3,TC|AILR|CAIE|ECU,FX-07-U01|FX-07-U02|FX-07-U03|FX-07-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-08,1,2,Day1_Table2_clip2.csv,"Lightning Talk and Q&A: Confident Answers, Uncertain Evidence",10083,4,SYS|TC,FX-08-U01|FX-08-U02|FX-08-U03|FX-08-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-09,2,3,Day2_Table3_clip1.csv,Poster Synthesis and Mentor Review,2233,4,ECU|AILR|STEM,FX-09-U01|FX-09-U02|FX-09-U03|FX-09-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-10,2,4,Day2_Table4_clip1.csv,Poster Synthesis and Mentor Review,2333,3,SYS|AILR,FX-10-U01|FX-10-U02|FX-10-U03|FX-10-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-11,2,5,Day2_Table5_clip1.csv,Cross-Table Evidence Exchange,8233,4,TC|CAIE|STEM,FX-11-U01|FX-11-U02|FX-11-U03|FX-11-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-12,2,6,Day2_Table6_clip1.csv,Cross-Table Evidence Exchange,8383,3,ECU|STEM,FX-12-U01|FX-12-U02|FX-12-U03|FX-12-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-13,2,1,Day2_Table1_clip2.csv,End-of-Event Poster Presentations,18983,4,SYS|TC|CAIE,FX-13-U01|FX-13-U02|FX-13-U03|FX-13-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs
+FX-14,2,2,Day2_Table2_clip2.csv,End-of-Event Poster Presentations,19083,1,,FX-14-U01|FX-14-U02|FX-14-U03|FX-14-U04,Fictional Appendix A designed example; independent expectations are NOT autocoder inputs

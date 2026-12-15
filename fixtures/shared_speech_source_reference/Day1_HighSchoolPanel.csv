@@ -1,0 +1,20 @@
+utterance_id,recording_id,day,table,activity,start_seconds,end_seconds,speaker_id,text
+W1_ANN001,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,Exploration and Evidence Evaluation,45.00,54.00,Speaker 31,"Welcome to our two-day AI evidence event. I'm Anya, your Day 1 lead. We'll start with table conversations."
+W1_ANN002,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,Exploration and Evidence Evaluation,60.00,70.00,Speaker 31,"Please record uncertainty and check model claims against sources. After table work, join the high school panel and lightning talk."
+W1_ANN003,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,Exploration and Evidence Evaluation,77.00,85.00,Speaker 31,"Each of our six tables has students, a teacher, a physician, and a data scientist. Begin by introducing yourselves."
+W1_D1-A2_U001,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5405.00,5413.20,Speaker 31,"I am Anya, facilitating our high school panel. How do you decide when an AI answer deserves checking?"
+W1_D1-A2_U002,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5419.00,5427.20,Speaker 32,"I am Aaliyah from Table 1. If the answer sounds certain, I want to see what evidence it actually uses."
+W1_D1-A2_U003,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5433.00,5441.20,Speaker 33,"I am Sofia from Table 2. In healthcare, missing details in the question might completely change the answer."
+W1_D1-A2_U004,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5447.00,5455.20,Speaker 34,I am Isabella from Table 3. A system can describe a pattern without proving that it is accurate for everyone.
+W1_D1-A2_U005,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5461.00,5469.20,Speaker 35,"I am Amir from Table 4. It helps to compare the AI output with the original dataset, not only another chatbot."
+W1_D1-A2_U006,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5475.00,5483.20,Speaker 36,I am Ava from Table 6. We should ask who is missing from the data before making a recommendation.
+W1_D1-A2_U007,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5489.00,5497.20,Speaker 31,What is an example of changing your mind after checking something?
+W1_D1-A2_U008,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5503.00,5511.20,Speaker 32,At first I thought two sensor readings were enough to choose the better device. Now I think they only show variation.
+W1_D1-A2_U009,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5517.00,5525.20,Speaker 33,"I originally accepted a chatbot summary. When I checked its source, I found a qualification it had skipped."
+W1_D1-A2_U010,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5531.00,5539.20,Speaker 34,I would add that a high confidence score still needs a clear meaning; it is not automatically clinical confidence.
+W1_D1-A2_U011,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5545.00,5553.20,Speaker 31,Does anyone disagree or see a limitation in that approach?
+W1_D1-A2_U012,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5559.00,5567.20,Speaker 35,"Comparing multiple bots can repeat the same error, so I would look for evidence outside the model."
+W1_D1-A2_U013,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5573.00,5581.20,Speaker 36,And people without access to the same tools may need another way to check the claim.
+W1_D1-A2_U014,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5587.00,5595.20,Speaker 31,What should an adult mentor do when a student challenges an explanation?
+W1_D1-A2_U015,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5601.00,5609.20,Speaker 32,"Ask us what evidence would settle the question, rather than simply giving us an answer."
+W1_D1-A2_U016,FICTIONAL_SCRIPT_REFERENCE_ONLY,1,,High School Panel: Questions We Ask AI,5615.00,5623.20,Speaker 31,Thank you. Those questions will guide the next session.
